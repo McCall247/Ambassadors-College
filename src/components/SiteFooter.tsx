@@ -23,6 +23,8 @@ export function SiteFooter() {
           <ul className="space-y-2 text-sm opacity-80">
             <li><Link to="/about" className="hover:opacity-100 hover:underline">About</Link></li>
             <li><Link to="/academics" className="hover:opacity-100 hover:underline">Academics</Link></li>
+            <li><Link to="/student-life" className="hover:opacity-100 hover:underline">Student Life</Link></li>
+            <li><Link to="/admissions" className="hover:opacity-100 hover:underline">Admissions</Link></li>
             <li><Link to="/blog" className="hover:opacity-100 hover:underline">Blog</Link></li>
             <li><Link to="/contact" className="hover:opacity-100 hover:underline">Contact</Link></li>
           </ul>
