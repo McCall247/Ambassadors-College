@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Reveal } from "@/components/Reveal";
 import building from "@/assets/building.asset.json";
-import { GraduationCap, FlaskConical, Globe2, Music, Trophy, Heart } from "lucide-react";
+import { GraduationCap, FlaskConical, Globe2, Music, Trophy, Heart, BookOpen, Microscope, Laptop, CheckCircle2 } from "lucide-react";
 
 export const Route = createFileRoute("/academics")({
   head: () => ({
@@ -121,6 +121,62 @@ function Academics() {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* FACILITIES */}
+      <section className="container mx-auto px-6 py-24">
+        <Reveal>
+          <div className="max-w-2xl">
+            <div className="text-xs tracking-[0.3em] uppercase text-primary mb-4">Facilities</div>
+            <h2 className="font-display text-4xl md:text-5xl">Rooms built for inquiry.</h2>
+          </div>
+        </Reveal>
+        <div className="mt-14 grid md:grid-cols-3 gap-6">
+          {[
+            { icon: Microscope, t: "Science laboratories", d: "Well-equipped Physics, Chemistry and Biology labs supporting the SSCE practicals and a culture of hands-on enquiry." },
+            { icon: Laptop, t: "Computer laboratory", d: "A dedicated computer lab introduces students to contemporary information technology and creative digital practice." },
+            { icon: BookOpen, t: "Library", d: "A growing collection where students read and study during free periods, with continued investment toward an outstanding standard." },
+          ].map((f, i) => (
+            <Reveal key={f.t} delay={i * 100}>
+              <div className="bg-card border border-border rounded-2xl p-8 hover-lift h-full">
+                <f.icon className="h-6 w-6 text-primary mb-5" />
+                <h3 className="font-display text-xl mb-3">{f.t}</h3>
+                <p className="text-sm text-foreground/80 leading-relaxed">{f.d}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      {/* ASSESSMENT */}
+      <section className="bg-primary text-primary-foreground py-24">
+        <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-14">
+          <Reveal>
+            <div className="text-xs tracking-[0.3em] uppercase opacity-70 mb-4">Continuous assessment</div>
+            <h2 className="font-display text-4xl md:text-5xl leading-tight">
+              Progress measured term by term.
+            </h2>
+            <p className="mt-6 opacity-85 leading-relaxed">
+              Performance is monitored through tests, projects, assignments, class work and terminal
+              examinations. Cumulative scores carry forward into subsequent terms.
+            </p>
+          </Reveal>
+          <Reveal delay={120}>
+            <ul className="space-y-4">
+              {[
+                "Junior school promotion: minimum 50% of total marks obtainable.",
+                "Senior school: at least 7 credits including English, Mathematics + 5 core subjects in major.",
+                "Periodic tests feed continuous assessment scores each term.",
+                "Mid-term reports issued in person on Open Day.",
+              ].map((r) => (
+                <li key={r} className="flex gap-3 items-start border-b border-primary-foreground/15 pb-4">
+                  <CheckCircle2 className="h-5 w-5 text-[color:var(--gold)] shrink-0 mt-0.5" />
+                  <span className="opacity-90">{r}</span>
+                </li>
+              ))}
+            </ul>
+          </Reveal>
         </div>
       </section>
     </>

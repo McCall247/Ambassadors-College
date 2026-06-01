@@ -120,6 +120,55 @@ function About() {
           </Reveal>
         </div>
       </section>
+
+      <section className="container mx-auto px-6 py-24">
+        <Reveal>
+          <div className="text-xs tracking-[0.3em] uppercase text-primary mb-5">Leadership</div>
+          <h2 className="font-display text-4xl md:text-5xl max-w-2xl">The people who carry the torch.</h2>
+        </Reveal>
+        <div className="mt-14 grid md:grid-cols-3 gap-6">
+          {[
+            { name: "Mr. S. O. Omoyewi", role: "Principal" },
+            { name: "Mr. Fernando A.A.", role: "Vice Principal" },
+            { name: "Mr. Abdoubou B.O.", role: "Vice Principal" },
+          ].map((l, i) => (
+            <Reveal key={l.name} delay={i * 100}>
+              <div className="bg-card border border-border rounded-2xl p-8 hover-lift h-full">
+                <div className="w-14 h-14 rounded-full bg-gradient-to-br from-primary to-[color:var(--gold)] flex items-center justify-center text-primary-foreground font-display text-xl mb-5">
+                  {l.name.split(" ").map((n) => n[0]).slice(0, 2).join("")}
+                </div>
+                <div className="font-display text-xl">{l.name}</div>
+                <div className="text-sm text-muted-foreground tracking-wide mt-1">{l.role}</div>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-secondary/40 py-24">
+        <div className="container mx-auto px-6">
+          <Reveal>
+            <div className="max-w-3xl">
+              <div className="text-xs tracking-[0.3em] uppercase text-primary mb-5">Character of the school</div>
+              <h2 className="font-display text-4xl md:text-5xl leading-tight">
+                Quality education for the everyday Nigerian family.
+              </h2>
+              <div className="mt-8 space-y-5 text-foreground/85 leading-relaxed">
+                <p>
+                  Ambassadors College strives to make quality education available to the masses — not
+                  just to the few privileged. Our fees are fixed with this in mind.
+                </p>
+                <p>
+                  As a Christian, co-educational school, we operate on the principles of love, faith,
+                  fairness, honesty and holiness. Christian virtues and disciplines are woven through
+                  every part of school life, while we respect that faith outside school is freely
+                  practiced.
+                </p>
+              </div>
+            </div>
+          </Reveal>
+        </div>
+      </section>
     </>
   );
 }

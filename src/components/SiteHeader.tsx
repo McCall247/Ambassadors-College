@@ -7,6 +7,8 @@ const nav = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/academics", label: "Academics" },
+  { to: "/student-life", label: "Student Life" },
+  { to: "/admissions", label: "Admissions" },
   { to: "/blog", label: "Blog" },
   { to: "/contact", label: "Contact" },
 ];
@@ -39,7 +41,7 @@ export function SiteHeader() {
           </div>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-9">
+        <nav className="hidden lg:flex items-center gap-7">
           {nav.map((n) => (
             <Link
               key={n.to}
@@ -59,13 +61,13 @@ export function SiteHeader() {
           </Link>
         </nav>
 
-        <button className="md:hidden text-primary" onClick={() => setOpen(!open)} aria-label="Toggle menu">
+        <button className="lg:hidden text-primary" onClick={() => setOpen(!open)} aria-label="Toggle menu">
           {open ? <X /> : <Menu />}
         </button>
       </div>
 
       {open && (
-        <div className="md:hidden bg-background border-t border-border animate-fade-in">
+        <div className="lg:hidden bg-background border-t border-border animate-fade-in">
           <div className="container mx-auto px-6 py-4 flex flex-col gap-4">
             {nav.map((n) => (
               <Link key={n.to} to={n.to} onClick={() => setOpen(false)} className="text-foreground/80 hover:text-primary py-1">
