@@ -1,5 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import campus from "@/assets/campus.asset.json";
+import portrait1 from "@/assets/portrait-1.asset.json";
+import portrait2 from "@/assets/portrait-2.asset.json";
+import portrait3 from "@/assets/portrait-3.asset.json";
 import { Reveal } from "@/components/Reveal";
 import { Quote } from "lucide-react";
 
@@ -15,6 +18,9 @@ export const Route = createFileRoute("/about")({
   }),
   component: About,
 });
+
+const portraits = [portrait1.url, portrait2.url, portrait3.url];
+
 
 const proprietors = [
   "Pastor (Prof.) Akin Agboola",
