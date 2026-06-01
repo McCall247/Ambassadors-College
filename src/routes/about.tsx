@@ -1,5 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import campus from "@/assets/campus.asset.json";
+import portrait1 from "@/assets/portrait-1.asset.json";
+import portrait2 from "@/assets/portrait-2.asset.json";
+import portrait3 from "@/assets/portrait-3.asset.json";
 import { Reveal } from "@/components/Reveal";
 import { Quote } from "lucide-react";
 
@@ -15,6 +18,9 @@ export const Route = createFileRoute("/about")({
   }),
   component: About,
 });
+
+const portraits = [portrait1.url, portrait2.url, portrait3.url];
+
 
 const proprietors = [
   "Pastor (Prof.) Akin Agboola",
@@ -110,40 +116,60 @@ function About() {
             <p className="mt-4 opacity-80">The six founding educationists who established the school in 1993.</p>
           </Reveal>
           <Reveal delay={120} className="md:col-span-2">
-            <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-4">
-              {proprietors.map((p) => (
-                <li key={p} className="border-b border-primary-foreground/15 pb-3 font-display text-lg">
-                  {p}
-                </li>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+              {proprietors.map((p, i) => (
+                <div key={p} className="group lift-on-hover">
+                  <div className="img-zoom relative aspect-[4/5] rounded-2xl overflow-hidden bg-primary-foreground/10 border border-primary-foreground/15">
+                    <img
+                      src={portraits[i % portraits.length]}
+                      alt={`${p} — founding proprietor portrait placeholder`}
+                      className="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent" />
+                    <div className="absolute bottom-0 left-0 right-0 p-4">
+                      <div className="text-[10px] tracking-[0.3em] uppercase text-[color:var(--gold)] mb-1">Founder</div>
+                      <div className="font-display text-base leading-snug text-primary-foreground">{p}</div>
+                    </div>
+                  </div>
+                </div>
               ))}
-            </ul>
+            </div>
+            <p className="mt-6 text-xs opacity-60 italic">Portrait placeholders — replace with official photography when available.</p>
           </Reveal>
         </div>
       </section>
 
       <section className="container mx-auto px-6 py-24">
         <Reveal>
-          <div className="text-xs tracking-[0.3em] uppercase text-primary mb-5">Leadership</div>
+          <div className="eyebrow mb-5">Leadership</div>
           <h2 className="font-display text-4xl md:text-5xl max-w-2xl">The people who carry the torch.</h2>
+          <p className="mt-4 text-muted-foreground max-w-xl">Educators with the experience and conviction to model the pursuit of excellence — every day, in every corridor.</p>
         </Reveal>
         <div className="mt-14 grid md:grid-cols-3 gap-6">
           {[
-            { name: "Mr. S. O. Omoyewi", role: "Principal" },
-            { name: "Mr. Fernando A.A.", role: "Vice Principal" },
-            { name: "Mr. Abdoubou B.O.", role: "Vice Principal" },
+            { name: "Mr. S. O. Omoyewi", role: "Principal", img: portrait1.url },
+            { name: "Mr. Fernando A.A.", role: "Vice Principal", img: portrait2.url },
+            { name: "Mr. Abdoubou B.O.", role: "Vice Principal", img: portrait3.url },
           ].map((l, i) => (
             <Reveal key={l.name} delay={i * 100}>
-              <div className="bg-card border border-border rounded-2xl p-8 hover-lift h-full">
-                <div className="w-14 h-14 rounded-full bg-gradient-to-br from-primary to-[color:var(--gold)] flex items-center justify-center text-primary-foreground font-display text-xl mb-5">
-                  {l.name.split(" ").map((n) => n[0]).slice(0, 2).join("")}
+              <div className="group bg-card border border-border rounded-2xl overflow-hidden hover-lift h-full">
+                <div className="img-zoom aspect-[4/5] bg-secondary/40">
+                  <img src={l.img} alt={`${l.name} — ${l.role} portrait placeholder`} className="w-full h-full object-cover" />
                 </div>
-                <div className="font-display text-xl">{l.name}</div>
-                <div className="text-sm text-muted-foreground tracking-wide mt-1">{l.role}</div>
+                <div className="p-6">
+                  <div className="text-[10px] tracking-[0.3em] uppercase text-primary mb-2">{l.role}</div>
+                  <div className="font-display text-xl">{l.name}</div>
+                  <div className="mt-4 h-px w-10 bg-[color:var(--gold)]" />
+                </div>
               </div>
             </Reveal>
           ))}
         </div>
+        <Reveal delay={400}>
+          <p className="mt-8 text-xs text-muted-foreground italic">Portrait placeholders — replace with official photography when available.</p>
+        </Reveal>
       </section>
+
 
       <section className="bg-secondary/40 py-24">
         <div className="container mx-auto px-6">
