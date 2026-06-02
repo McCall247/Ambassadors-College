@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Reveal } from "@/components/Reveal";
+import { CTABanner } from "@/components/CTABanner";
 import students from "@/assets/students.asset.json";
 import campus from "@/assets/campus.asset.json";
 import building from "@/assets/building.asset.json";
@@ -114,6 +115,8 @@ function Blog() {
           </Reveal>
         ))}
       </section>
+
+      <CTABanner />
     </>
   );
 }

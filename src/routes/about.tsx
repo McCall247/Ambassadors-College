@@ -1,9 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import campus from "@/assets/campus.asset.json";
+import heritage from "@/assets/heritage.asset.json";
 import portrait1 from "@/assets/portrait-1.asset.json";
 import portrait2 from "@/assets/portrait-2.asset.json";
 import portrait3 from "@/assets/portrait-3.asset.json";
 import { Reveal } from "@/components/Reveal";
+import { CTABanner } from "@/components/CTABanner";
 import { Quote } from "lucide-react";
 
 export const Route = createFileRoute("/about")({
@@ -172,9 +174,9 @@ function About() {
 
 
       <section className="bg-secondary/40 py-24">
-        <div className="container mx-auto px-6">
-          <Reveal>
-            <div className="max-w-3xl">
+        <div className="container mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">
+          <Reveal className="lg:col-span-7">
+            <div className="max-w-2xl">
               <div className="text-xs tracking-[0.3em] uppercase text-primary mb-5">Character of the school</div>
               <h2 className="font-display text-4xl md:text-5xl leading-tight">
                 Quality education for the everyday Nigerian family.
@@ -193,8 +195,21 @@ function About() {
               </div>
             </div>
           </Reveal>
+          <Reveal delay={150} className="lg:col-span-5">
+            <div className="relative">
+              <div className="img-zoom rounded-3xl overflow-hidden aspect-[4/5] shadow-elegant">
+                <img src={heritage.url} alt="Ambassadors College community" className="w-full h-full object-cover" />
+              </div>
+              <div className="absolute -bottom-6 -left-6 hidden md:block bg-[color:var(--gold)] text-primary rounded-2xl px-6 py-4 max-w-[220px] shadow-elegant">
+                <div className="font-display text-2xl leading-tight">For every child.</div>
+                <div className="text-[10px] tracking-[0.25em] uppercase mt-1 opacity-80">Slow · Average · Fast</div>
+              </div>
+            </div>
+          </Reveal>
         </div>
       </section>
+
+      <CTABanner />
     </>
   );
 }

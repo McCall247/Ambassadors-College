@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Reveal } from "@/components/Reveal";
+import { CTABanner } from "@/components/CTABanner";
 import { ArrowRight, Calendar, ClipboardCheck, GraduationCap, Shirt, BookMarked, Heart, Clock } from "lucide-react";
 import banner from "@/assets/ambassadors-banner.jpg";
 
