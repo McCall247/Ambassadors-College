@@ -28,16 +28,21 @@ export function SiteHeader() {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-500 ${
         scrolled
-          ? "bg-background/85 backdrop-blur-xl border-b border-border/60 py-3"
+          ? "bg-background/70 border-b border-border/60 py-3"
           : "bg-transparent py-5"
       }`}
+      style={scrolled ? { backdropFilter: "blur(11px)", WebkitBackdropFilter: "blur(11px)" } : undefined}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3 group">
           <img src={logo.url} alt="Ambassadors College crest" className="h-11 w-11 object-contain transition-transform duration-500 group-hover:rotate-[8deg]" />
           <div className="leading-tight">
-            <div className="font-display text-lg font-semibold text-primary">Ambassadors College</div>
-            <div className="text-[10px] tracking-[0.25em] uppercase text-muted-foreground">Pursuit of Excellence</div>
+            <div className={`font-display text-lg font-semibold transition-colors ${scrolled ? "text-primary" : "text-white"}`}>
+              Ambassadors College
+            </div>
+            <div className={`text-[10px] tracking-[0.25em] uppercase transition-colors ${scrolled ? "text-muted-foreground" : "text-white/70"}`}>
+              Pursuit of Excellence
+            </div>
           </div>
         </Link>
 
@@ -46,22 +51,34 @@ export function SiteHeader() {
             <Link
               key={n.to}
               to={n.to}
-              className="story-link text-sm font-medium text-foreground/80 hover:text-primary transition-colors"
-              activeProps={{ className: "text-primary" }}
+              className={`story-link text-sm font-medium transition-colors ${
+                scrolled
+                  ? "text-foreground/80 hover:text-primary"
+                  : "text-white hover:text-primary"
+              }`}
+              activeProps={{ className: scrolled ? "text-primary" : "text-[color:var(--gold)]" }}
               activeOptions={{ exact: n.to === "/" }}
             >
               {n.label}
             </Link>
           ))}
           <Link
-            to="/contact"
-            className="inline-flex items-center px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-medium hover-lift"
+            to="/admissions"
+            className={`inline-flex items-center px-5 py-2.5 rounded-full text-sm font-medium hover-lift transition-colors ${
+              scrolled
+                ? "bg-primary text-primary-foreground"
+                : "bg-white text-primary hover:bg-[color:var(--gold)]"
+            }`}
           >
             Apply
           </Link>
         </nav>
 
-        <button className="lg:hidden text-primary" onClick={() => setOpen(!open)} aria-label="Toggle menu">
+        <button
+          className={`lg:hidden ${scrolled ? "text-primary" : "text-white"}`}
+          onClick={() => setOpen(!open)}
+          aria-label="Toggle menu"
+        >
           {open ? <X /> : <Menu />}
         </button>
       </div>

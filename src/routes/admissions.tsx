@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Reveal } from "@/components/Reveal";
+import { CTABanner } from "@/components/CTABanner";
 import { ArrowRight, Calendar, ClipboardCheck, GraduationCap, Shirt, BookMarked, Heart, Clock } from "lucide-react";
 import banner from "@/assets/ambassadors-banner.jpg";
 
@@ -164,6 +165,8 @@ function Admissions() {
           ))}
         </div>
       </section>
+
+      <CTABanner eyebrow="Ready when you are" title={<>Take the next step <em className="italic">today</em>.</>} description="Forms are available at the bursar's office. Tests are written, marked and released the same day — clarity for you and your child without delay." />
     </>
   );
 }

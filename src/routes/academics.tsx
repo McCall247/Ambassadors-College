@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Reveal } from "@/components/Reveal";
+import { CTABanner } from "@/components/CTABanner";
 import building from "@/assets/building.asset.json";
-import { GraduationCap, FlaskConical, Globe2, Music, Trophy, Heart, BookOpen, Microscope, Laptop, CheckCircle2 } from "lucide-react";
+import { GraduationCap, FlaskConical, Globe2, Music, Trophy, Heart, BookOpen, Microscope, Laptop, CheckCircle2, NotebookPen, Store } from "lucide-react";
 
 export const Route = createFileRoute("/academics")({
   head: () => ({
@@ -179,6 +180,35 @@ function Academics() {
           </Reveal>
         </div>
       </section>
+
+      {/* NOTEBOOKS & VENTURES */}
+      <section className="container mx-auto px-6 py-24 grid md:grid-cols-2 gap-6">
+        <Reveal>
+          <div className="bg-card border border-border rounded-2xl p-8 md:p-10 h-full hover-lift">
+            <NotebookPen className="h-6 w-6 text-primary mb-5" />
+            <h3 className="font-display text-2xl mb-3">Customised notebooks</h3>
+            <p className="text-foreground/80 leading-relaxed">
+              The school has its own customised notebooks. All students are expected to buy their
+              notebooks — including exercise books for tests — from the school. No outside
+              notebooks are accommodated, so every page across the school carries the same
+              standard of presentation.
+            </p>
+          </div>
+        </Reveal>
+        <Reveal delay={120}>
+          <div className="bg-primary text-primary-foreground rounded-2xl p-8 md:p-10 h-full hover-lift">
+            <Store className="h-6 w-6 text-[color:var(--gold)] mb-5" />
+            <h3 className="font-display text-2xl mb-3">School ventures</h3>
+            <p className="opacity-85 leading-relaxed">
+              Our in-house venture stocks the materials students need — school uniform, customised
+              notebooks, textbooks and cortina sandals — so parents can complete preparation in
+              one place at school-approved standards.
+            </p>
+          </div>
+        </Reveal>
+      </section>
+
+      <CTABanner />
     </>
   );
 }
