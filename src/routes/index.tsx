@@ -290,9 +290,6 @@ function Home() {
         </Reveal>
       </section>
 
-      {/* (legacy collage removed for equal-height gallery) */}
-      <div className="hidden">{/* spacer */}</div>
-      </section>
 
       {/* ANTHEM TEASER */}
       <section className="bg-secondary/40 py-28">
