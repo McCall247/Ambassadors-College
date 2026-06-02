@@ -79,7 +79,9 @@
 
 @layer base {
   * { border-color: var(--color-border); }
-  html { scroll-behavior: smooth; }
+  /* Lenis handles smooth scrolling — keep CSS off to avoid double-scroll */
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);

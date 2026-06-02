@@ -9,6 +9,7 @@ import life2 from "@/assets/student-life-2.jpg";
 import life3 from "@/assets/student-life-3.jpg";
 import portrait1 from "@/assets/portrait-1.asset.json";
 import { Reveal } from "@/components/Reveal";
+import { CTABanner } from "@/components/CTABanner";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -256,37 +257,41 @@ function Home() {
           </div>
         </Reveal>
 
-        <div className="grid grid-cols-12 gap-4 md:gap-5">
-          <Reveal className="col-span-12 md:col-span-7">
-            <div className="img-zoom rounded-2xl overflow-hidden aspect-[16/11]">
-              <img src={banner} alt="Ambassadors College students" className="w-full h-full object-cover" />
-            </div>
-          </Reveal>
-          <Reveal delay={100} className="col-span-6 md:col-span-5">
-            <div className="img-zoom rounded-2xl overflow-hidden aspect-[4/5]">
-              <img src={life1} alt="Students engaged in learning" className="w-full h-full object-cover" />
-            </div>
-          </Reveal>
-          <Reveal delay={150} className="col-span-6 md:col-span-4">
-            <div className="img-zoom rounded-2xl overflow-hidden aspect-square">
-              <img src={life2} alt="Campus life" className="w-full h-full object-cover" />
-            </div>
-          </Reveal>
-          <Reveal delay={200} className="col-span-12 md:col-span-4">
-            <div className="img-zoom rounded-2xl overflow-hidden aspect-square">
-              <img src={life3} alt="Students at activities" className="w-full h-full object-cover" />
-            </div>
-          </Reveal>
-          <Reveal delay={250} className="col-span-12 md:col-span-4">
-            <div className="bg-primary text-primary-foreground rounded-2xl p-8 aspect-square flex flex-col justify-between">
+        {/* Equal-height image grid */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-5">
+          {[
+            { src: banner, alt: "Ambassadors College students" },
+            { src: life1, alt: "Students engaged in learning" },
+            { src: life2, alt: "Campus life" },
+            { src: life3, alt: "Students at activities" },
+          ].map((g, i) => (
+            <Reveal key={i} delay={i * 100} className="col-span-1">
+              <div className="img-zoom rounded-2xl overflow-hidden h-[280px] md:h-[360px]">
+                <img src={g.src} alt={g.alt} className="w-full h-full object-cover" />
+              </div>
+            </Reveal>
+          ))}
+        </div>
+
+        {/* Anthem quote card under gallery */}
+        <Reveal delay={300}>
+          <div className="mt-5 bg-primary text-primary-foreground rounded-2xl p-8 md:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <div className="flex items-start gap-5">
               <Quote />
               <div>
-                <p className="font-display text-2xl leading-snug italic">"Forward ever, backward never."</p>
-                <div className="mt-4 text-xs tracking-[0.3em] uppercase opacity-70">— School anthem</div>
+                <p className="font-display text-2xl md:text-3xl leading-snug italic">"Forward ever, backward never."</p>
+                <div className="mt-3 text-xs tracking-[0.3em] uppercase opacity-70">— School anthem</div>
               </div>
             </div>
-          </Reveal>
-        </div>
+            <Link to="/student-life" className="story-link text-[color:var(--gold)] font-medium inline-flex items-center gap-2 text-sm shrink-0">
+              See student life <ArrowUpRight className="h-4 w-4" />
+            </Link>
+          </div>
+        </Reveal>
+      </section>
+
+      {/* (legacy collage removed for equal-height gallery) */}
+      <div className="hidden">{/* spacer */}</div>
       </section>
 
       {/* ANTHEM TEASER */}
@@ -317,32 +322,7 @@ function Home() {
       </section>
 
       {/* CTA */}
-      <section className="container mx-auto px-6 py-28">
-        <Reveal>
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-hero p-12 md:p-20 text-primary-foreground grain">
-            <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-[color:var(--gold)]/20 blur-3xl" />
-            <div className="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-[color:var(--gold)]/10 blur-3xl" />
-            <div className="relative max-w-3xl">
-              <div className="text-[11px] tracking-[0.32em] uppercase text-[color:var(--gold)] mb-5">Admissions open</div>
-              <h2 className="font-display text-4xl md:text-6xl leading-[1.05] tracking-tight">
-                A new session is beginning. <em className="italic">Will yours?</em>
-              </h2>
-              <p className="mt-8 text-lg opacity-90 max-w-xl">
-                We admit children of all races, ethnic groups and creed between the ages of 9 and 16.
-                Entrance assessments are marked and released the same day.
-              </p>
-              <div className="mt-10 flex flex-wrap gap-4">
-                <Link to="/admissions" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-primary-foreground text-primary font-medium hover-lift">
-                  Begin Application <ArrowRight className="h-4 w-4" />
-                </Link>
-                <Link to="/contact" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 transition-colors">
-                  Speak to the Bursar
-                </Link>
-              </div>
-            </div>
-          </div>
-        </Reveal>
-      </section>
+      <CTABanner />
     </>
   );
 }
