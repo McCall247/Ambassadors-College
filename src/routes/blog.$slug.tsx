@@ -165,7 +165,7 @@ function BlogPost() {
               <p className="mt-6 text-lg text-muted-foreground max-w-3xl leading-relaxed">{post.excerpt}</p>
               <div className="mt-10 flex items-center gap-4">
                 <div className="w-12 h-12 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-display">
-                  {post.author.split(" ").map((n) => n[0]).slice(-2).join("")}
+                  {post.author.split(" ").map((n: string) => n[0]).slice(-2).join("")}
                 </div>
                 <div>
                   <div className="font-medium">{post.author}</div>
