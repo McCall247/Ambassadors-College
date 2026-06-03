@@ -90,7 +90,7 @@ function Blog() {
               </div>
               <h2 className="mt-5 font-display text-3xl md:text-4xl leading-tight">{featured.title}</h2>
               <p className="mt-5 text-muted-foreground leading-relaxed">{featured.excerpt}</p>
-              <Link to="/blog" className="mt-8 story-link inline-flex items-center gap-2 text-primary font-medium">
+              <Link to="/blog/$slug" params={{ slug: featured.slug }} className="mt-8 story-link inline-flex items-center gap-2 text-primary font-medium">
                 Read article <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
