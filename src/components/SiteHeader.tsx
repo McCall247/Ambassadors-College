@@ -1,7 +1,7 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/logo.asset.json";
+import logo from "@/assets/logo.jpg";
 
 const nav = [
   { to: "/", label: "Home" },
@@ -39,7 +39,7 @@ export function SiteHeader() {
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3 group">
-          <img src={logo.url} alt="Ambassadors College crest" className="h-11 w-11 object-contain transition-transform duration-500 group-hover:rotate-[8deg]" />
+          <img src={logo} alt="Ambassadors College crest" className="h-11 w-11 object-contain transition-transform duration-500 group-hover:rotate-[8deg]" />
           <div className="leading-tight">
             <div className={`font-display text-lg font-semibold transition-colors ${scrolled ? "text-primary" : "text-white"}`}>
               Ambassadors College
