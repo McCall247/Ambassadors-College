@@ -21,6 +21,7 @@ export const Route = createFileRoute("/blog")({
 
 const posts = [
   {
+    slug: "inter-house-sports-2026",
     title: "Inter-House Sports lights up the new term",
     excerpt: "Four houses, hundreds of athletes, and a campus alive with cheers — our annual sports festival proved once again why community matters.",
     date: "March 14, 2026",
@@ -28,6 +29,7 @@ const posts = [
     image: students.url,
   },
   {
+    slug: "speech-and-prize-giving",
     title: "Speech & Prize-Giving honours our top scholars",
     excerpt: "A celebration of academic distinction and character, with awards across all subject areas and year groups.",
     date: "February 02, 2026",
@@ -35,6 +37,7 @@ const posts = [
     image: campus.url,
   },
   {
+    slug: "assessment-day-guide",
     title: "Admissions: what to expect on assessment day",
     excerpt: "A walk-through of our same-day entrance examination — what to bring, how it's marked, and what comes next.",
     date: "January 18, 2026",
@@ -42,6 +45,7 @@ const posts = [
     image: building.url,
   },
   {
+    slug: "customised-notebook-programme",
     title: "Inside our customised notebook programme",
     excerpt: "Why every student writes in the same books — and how it shapes a shared standard of presentation across the school.",
     date: "December 09, 2025",
@@ -49,6 +53,7 @@ const posts = [
     image: campus.url,
   },
   {
+    slug: "open-day-reflections",
     title: "PTA reflections from the last open day",
     excerpt: "Parents and teachers met to discuss progress, raise concerns and shape the term ahead. Highlights from the conversation.",
     date: "November 22, 2025",
@@ -85,7 +90,7 @@ function Blog() {
               </div>
               <h2 className="mt-5 font-display text-3xl md:text-4xl leading-tight">{featured.title}</h2>
               <p className="mt-5 text-muted-foreground leading-relaxed">{featured.excerpt}</p>
-              <Link to="/blog" className="mt-8 story-link inline-flex items-center gap-2 text-primary font-medium">
+              <Link to="/blog/$slug" params={{ slug: featured.slug }} className="mt-8 story-link inline-flex items-center gap-2 text-primary font-medium">
                 Read article <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
@@ -96,7 +101,7 @@ function Blog() {
       <section className="container mx-auto px-6 py-20 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         {rest.map((p, i) => (
           <Reveal key={p.title} delay={i * 100}>
-            <article className="group h-full flex flex-col bg-card border border-border rounded-2xl overflow-hidden hover-lift">
+            <Link to="/blog/$slug" params={{ slug: p.slug }} className="group h-full flex flex-col bg-card border border-border rounded-2xl overflow-hidden hover-lift">
               <div className="aspect-[4/3] overflow-hidden">
                 <img src={p.image} alt={p.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
               </div>
@@ -111,7 +116,7 @@ function Blog() {
                   Read more <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                 </span>
               </div>
-            </article>
+            </Link>
           </Reveal>
         ))}
       </section>

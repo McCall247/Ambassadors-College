@@ -28,18 +28,41 @@ const pillars = [
 ];
 
 const rules = [
-  "Arrive early — assembly begins at 7:30am.",
-  "English is the language of school; Yoruba only in Yoruba lessons.",
-  "Neat, approved uniform at all times. No cosmetics, trinkets or unauthorized dress.",
-  "Boys must keep low cuts; girls follow the school-approved hairstyle.",
-  "Cell phones are prohibited on the school premises — any seized phone is not returned.",
-  "Keep the campus tidy — classrooms, labs, library, dining hall and toilets.",
-  "Join an approved club or society. Secret societies and cults are strictly forbidden.",
-  "No boyfriend/girlfriend relationships, love letters, or immoral conduct in the school.",
-  "No fighting, hooliganism, smoking, alcohol or hard drugs.",
+  "Arrive early — be at the assembly by 7:30 a.m.",
+  "Be ready for inspection of nails, teeth, hair, uniform and shoes as required.",
+  "Obey all lawful instructions from the Principal, Vice Principals and all staff.",
+  "Cooperate with school officers — prefects and class captains.",
+  "Boys keep low cuts with no special hairstyle; girls follow the school-approved hairstyle.",
+  "English is the language of school; Yoruba may only be spoken during Yoruba lessons.",
+  "Do not litter the compound — always use the waste bins provided.",
+  "Keep classrooms, laboratories, library, dining hall and toilets tidy at all times.",
+  "Wear neat, approved uniform. No slippers. Boys must tuck in shirts and wear ties properly.",
+  "No cosmetics of any kind.",
+  "No smoking, alcohol, hemp or hard drugs.",
+  "Join one of the approved school clubs or societies.",
+  "No secret society or cult membership — under any circumstance.",
+  "Absence of more than two (2) weeks without notice may lead to forced withdrawal.",
+  "Channel complaints through class captains, prefects, masters/mistresses and Vice Principals to the Principal.",
+  "Rioting, hooliganism or organising the same is a serious offence.",
+  "Damage to school property must be paid for — the whole class is liable if the offender is unknown.",
+  "Stealing earns public discipline on assembly and restitution of the stolen item.",
   "Respond promptly to the school bell — move briskly to assembly or class.",
-  "No chewing gum, eating in lessons, or rough play on the premises.",
-  "Damaged school property must be paid for — the class is liable if no offender is identified.",
+  "No cowboy jackets or any unauthorised dress.",
+  "No trinkets. Female students may wear small earrings only — no bangles, rings or necklaces.",
+  "Long break: 1:15–2:00 p.m. (Mon–Thu) and 10:15–10:45 a.m. (Fri). No outside purchases without permission.",
+  "Fighting is a serious offence and may lead to suspension.",
+  "Cheating in examinations and tests is strictly prohibited and may lead to repeating the class.",
+  "Keep school-fee tickets/receipts safely and produce them on demand.",
+  "Use only the approved toilets.",
+  "Come to school with the recommended textbooks and stationery.",
+  "Carry out all homework and assignments promptly.",
+  "No eating in class during lessons — eating is for break time only.",
+  "Attend all lessons and co-curricular activities punctually and regularly.",
+  "No boyfriend/girlfriend, love letters, or immoral relationships in the school.",
+  "Each student must have a decent school bag, a cutlass, a broom and a hoe — inspected on resumption day.",
+  "Cell phones are prohibited on the premises; any seized phone is not returned.",
+  "No chewing gum on the school premises.",
+  "No rough play of any kind.",
 ];
 
 const punishableOffences = [
@@ -209,6 +232,13 @@ function StudentLife() {
               Prefects may issue light punishments to latecomers and noisemakers — watering flowers,
               picking litter, cleaning classrooms, cutting grass. Serious offences, however, can lead
               to suspension or expulsion from the college.
+            </p>
+            <p className="mt-5 opacity-85 leading-relaxed">
+              The school does not encourage students to receive visitors during lessons. All
+              visitors are requested to report at the Principal's office at the first instance.
+              The visiting day for boarders is the second Saturday of every month between
+              10:00 a.m. and 4:00 p.m. — only parents/guardians recognized by the school may
+              visit students during this period.
             </p>
           </Reveal>
           <Reveal delay={120}>
