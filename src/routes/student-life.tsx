@@ -233,6 +233,13 @@ function StudentLife() {
               picking litter, cleaning classrooms, cutting grass. Serious offences, however, can lead
               to suspension or expulsion from the college.
             </p>
+            <p className="mt-5 opacity-85 leading-relaxed">
+              The school does not encourage students to receive visitors during lessons. All
+              visitors are requested to report at the Principal's office at the first instance.
+              The visiting day for boarders is the second Saturday of every month between
+              10:00 a.m. and 4:00 p.m. — only parents/guardians recognized by the school may
+              visit students during this period.
+            </p>
           </Reveal>
           <Reveal delay={120}>
             <ul className="space-y-4">
