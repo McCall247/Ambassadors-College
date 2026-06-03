@@ -21,6 +21,7 @@ export const Route = createFileRoute("/blog")({
 
 const posts = [
   {
+    slug: "inter-house-sports-2026",
     title: "Inter-House Sports lights up the new term",
     excerpt: "Four houses, hundreds of athletes, and a campus alive with cheers — our annual sports festival proved once again why community matters.",
     date: "March 14, 2026",
@@ -28,6 +29,7 @@ const posts = [
     image: students.url,
   },
   {
+    slug: "speech-and-prize-giving",
     title: "Speech & Prize-Giving honours our top scholars",
     excerpt: "A celebration of academic distinction and character, with awards across all subject areas and year groups.",
     date: "February 02, 2026",
@@ -35,6 +37,7 @@ const posts = [
     image: campus.url,
   },
   {
+    slug: "assessment-day-guide",
     title: "Admissions: what to expect on assessment day",
     excerpt: "A walk-through of our same-day entrance examination — what to bring, how it's marked, and what comes next.",
     date: "January 18, 2026",
@@ -42,6 +45,7 @@ const posts = [
     image: building.url,
   },
   {
+    slug: "customised-notebook-programme",
     title: "Inside our customised notebook programme",
     excerpt: "Why every student writes in the same books — and how it shapes a shared standard of presentation across the school.",
     date: "December 09, 2025",
@@ -49,6 +53,7 @@ const posts = [
     image: campus.url,
   },
   {
+    slug: "open-day-reflections",
     title: "PTA reflections from the last open day",
     excerpt: "Parents and teachers met to discuss progress, raise concerns and shape the term ahead. Highlights from the conversation.",
     date: "November 22, 2025",
