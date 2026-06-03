@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
-import students from "@/assets/students.asset.json";
+import students from "@/assets/students.jpg";
 
 interface CTABannerProps {
   eyebrow?: string;
@@ -25,7 +25,7 @@ export function CTABanner({
           {/* Right-side image to remove dead space */}
           <div className="hidden md:block absolute inset-y-0 right-0 w-1/2 pointer-events-none">
             <img
-              src={students.url}
+              src={students}
               alt=""
               aria-hidden
               className="w-full h-full object-cover opacity-25 mix-blend-luminosity"

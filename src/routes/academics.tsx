@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
-import building from "@/assets/building.asset.json";
+import building from "@/assets/building.jpg";
 import { GraduationCap, FlaskConical, Globe2, Music, Trophy, Heart, BookOpen, Microscope, Laptop, CheckCircle2, NotebookPen, Store } from "lucide-react";
 
 export const Route = createFileRoute("/academics")({
@@ -11,7 +11,7 @@ export const Route = createFileRoute("/academics")({
       { name: "description", content: "Junior and senior secondary curriculum, co-curricular activities and the academic life at Ambassadors College." },
       { property: "og:title", content: "Academics at Ambassadors College" },
       { property: "og:description", content: "Curriculum and student life at Ambassadors College, Ile-Ife." },
-      { property: "og:image", content: building.url },
+      { property: "og:image", content: building },
     ],
   }),
   component: Academics,

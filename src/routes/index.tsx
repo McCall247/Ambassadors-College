@@ -1,13 +1,13 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, BookOpen, Award, Users, Sparkles, Plane, Scissors, Home as HomeIcon, FlaskConical, Church, Trophy } from "lucide-react";
-import students from "@/assets/students.asset.json";
-import campus from "@/assets/campus.asset.json";
-import building from "@/assets/building.asset.json";
+import students from "@/assets/students.jpg";
+import campus from "@/assets/campus.jpg";
+import building from "@/assets/building.jpg";
 import banner from "@/assets/ambassadors-banner.jpg";
 import life1 from "@/assets/student-life-1.jpg";
 import life2 from "@/assets/student-life-2.jpg";
 import life3 from "@/assets/student-life-3.jpg";
-import portrait1 from "@/assets/portrait-1.asset.json";
+import portrait1 from "@/assets/portrait-1.jpg";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 
@@ -18,7 +18,7 @@ export const Route = createFileRoute("/")({
       { name: "description", content: "A co-educational Christian secondary school in Ile-Ife, Nigeria. Nurturing students academically, morally and spiritually since 1993." },
       { property: "og:title", content: "Ambassadors College — Pursuit of Excellence" },
       { property: "og:description", content: "A co-educational Christian secondary school in Ile-Ife since 1993." },
-      { property: "og:image", content: campus.url },
+      { property: "og:image", content: campus },
     ],
   }),
   component: Home,
@@ -39,7 +39,7 @@ function Home() {
       {/* HERO */}
       <section className="relative min-h-screen flex items-end overflow-hidden grain">
         <div className="absolute inset-0">
-          <img src={students.url} alt="Ambassadors College students at assembly" className="w-full h-full object-cover ken-burns" />
+          <img src={students} alt="Ambassadors College students at assembly" className="w-full h-full object-cover ken-burns" />
           <div className="absolute inset-0 bg-gradient-to-b from-primary/40 via-primary/30 to-primary/95" />
         </div>
         <div className="relative container mx-auto px-6 pb-24 pt-40 text-primary-foreground">
@@ -112,7 +112,7 @@ function Home() {
         <div className="grid lg:grid-cols-12 gap-10 items-center">
           <Reveal className="lg:col-span-5">
             <div className="img-zoom rounded-3xl overflow-hidden aspect-[4/5] shadow-elegant">
-              <img src={portrait1.url} alt="Principal of Ambassadors College" className="w-full h-full object-cover" />
+              <img src={portrait1} alt="Principal of Ambassadors College" className="w-full h-full object-cover" />
             </div>
           </Reveal>
           <Reveal delay={150} className="lg:col-span-7 lg:pl-8">
@@ -177,7 +177,7 @@ function Home() {
           <Reveal>
             <div className="relative">
               <div className="img-zoom relative">
-                <img src={building.url} alt="Ambassadors College classroom block" className="rounded-3xl shadow-elegant w-full aspect-[4/5] object-cover" />
+                <img src={building} alt="Ambassadors College classroom block" className="rounded-3xl shadow-elegant w-full aspect-[4/5] object-cover" />
               </div>
               <div className="absolute -bottom-8 -right-6 hidden md:block bg-primary text-primary-foreground rounded-2xl p-6 max-w-[240px] shadow-elegant">
                 <div className="font-display text-4xl">1993</div>

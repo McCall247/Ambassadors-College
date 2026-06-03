@@ -1,9 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
-import students from "@/assets/students.asset.json";
-import campus from "@/assets/campus.asset.json";
-import building from "@/assets/building.asset.json";
+import students from "@/assets/students.jpg";
+import campus from "@/assets/campus.jpg";
+import building from "@/assets/building.jpg";
 import { ArrowRight, Calendar } from "lucide-react";
 
 export const Route = createFileRoute("/blog")({
@@ -13,7 +13,7 @@ export const Route = createFileRoute("/blog")({
       { name: "description", content: "Stories, news and announcements from the Ambassadors College community." },
       { property: "og:title", content: "Ambassadors College Blog" },
       { property: "og:description", content: "Stories from the Ambassadors College community." },
-      { property: "og:image", content: students.url },
+      { property: "og:image", content: students },
     ],
   }),
   component: Blog,
@@ -26,7 +26,7 @@ const posts = [
     excerpt: "Four houses, hundreds of athletes, and a campus alive with cheers — our annual sports festival proved once again why community matters.",
     date: "March 14, 2026",
     tag: "Student Life",
-    image: students.url,
+    image: students,
   },
   {
     slug: "speech-and-prize-giving",
@@ -34,7 +34,7 @@ const posts = [
     excerpt: "A celebration of academic distinction and character, with awards across all subject areas and year groups.",
     date: "February 02, 2026",
     tag: "Academics",
-    image: campus.url,
+    image: campus,
   },
   {
     slug: "assessment-day-guide",
@@ -42,7 +42,7 @@ const posts = [
     excerpt: "A walk-through of our same-day entrance examination — what to bring, how it's marked, and what comes next.",
     date: "January 18, 2026",
     tag: "Admissions",
-    image: building.url,
+    image: building,
   },
   {
     slug: "customised-notebook-programme",
@@ -50,7 +50,7 @@ const posts = [
     excerpt: "Why every student writes in the same books — and how it shapes a shared standard of presentation across the school.",
     date: "December 09, 2025",
     tag: "Inside the school",
-    image: campus.url,
+    image: campus,
   },
   {
     slug: "open-day-reflections",
@@ -58,7 +58,7 @@ const posts = [
     excerpt: "Parents and teachers met to discuss progress, raise concerns and shape the term ahead. Highlights from the conversation.",
     date: "November 22, 2025",
     tag: "Community",
-    image: building.url,
+    image: building,
   },
 ];
 
