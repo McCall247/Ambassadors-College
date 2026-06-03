@@ -190,7 +190,7 @@ function BlogPost() {
           <div className="max-w-3xl mx-auto grid lg:grid-cols-[1fr_auto] gap-12 items-start">
             <Reveal>
               <div className="prose-editorial space-y-7 text-lg leading-[1.85] text-foreground/85">
-                {post.body.map((para, i) => (
+                {post.body.map((para: string, i: number) => (
                   <p key={i} className={i === 0 ? "first-letter:font-display first-letter:text-6xl first-letter:font-semibold first-letter:text-primary first-letter:float-left first-letter:mr-3 first-letter:leading-[0.9]" : ""}>
                     {para}
                   </p>
