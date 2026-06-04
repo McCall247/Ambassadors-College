@@ -1,9 +1,9 @@
-import { createFileRoute, Link, Outlet, useRouterState } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
-import students from "@/assets/students.jpg";
-import campus from "@/assets/campus.jpg";
-import building from "@/assets/building.jpg";
+import students from "@/assets/students.asset.json";
+import campus from "@/assets/campus.asset.json";
+import building from "@/assets/building.asset.json";
 import { ArrowRight, Calendar } from "lucide-react";
 
 export const Route = createFileRoute("/blog")({
@@ -13,7 +13,7 @@ export const Route = createFileRoute("/blog")({
       { name: "description", content: "Stories, news and announcements from the Ambassadors College community." },
       { property: "og:title", content: "Ambassadors College Blog" },
       { property: "og:description", content: "Stories from the Ambassadors College community." },
-      { property: "og:image", content: students },
+      { property: "og:image", content: students.url },
     ],
   }),
   component: Blog,
@@ -26,7 +26,7 @@ const posts = [
     excerpt: "Four houses, hundreds of athletes, and a campus alive with cheers — our annual sports festival proved once again why community matters.",
     date: "March 14, 2026",
     tag: "Student Life",
-    image: students,
+    image: students.url,
   },
   {
     slug: "speech-and-prize-giving",
@@ -34,7 +34,7 @@ const posts = [
     excerpt: "A celebration of academic distinction and character, with awards across all subject areas and year groups.",
     date: "February 02, 2026",
     tag: "Academics",
-    image: campus,
+    image: campus.url,
   },
   {
     slug: "assessment-day-guide",
@@ -42,7 +42,7 @@ const posts = [
     excerpt: "A walk-through of our same-day entrance examination — what to bring, how it's marked, and what comes next.",
     date: "January 18, 2026",
     tag: "Admissions",
-    image: building,
+    image: building.url,
   },
   {
     slug: "customised-notebook-programme",
@@ -50,7 +50,7 @@ const posts = [
     excerpt: "Why every student writes in the same books — and how it shapes a shared standard of presentation across the school.",
     date: "December 09, 2025",
     tag: "Inside the school",
-    image: campus,
+    image: campus.url,
   },
   {
     slug: "open-day-reflections",
@@ -58,22 +58,11 @@ const posts = [
     excerpt: "Parents and teachers met to discuss progress, raise concerns and shape the term ahead. Highlights from the conversation.",
     date: "November 22, 2025",
     tag: "Community",
-    image: building,
-  },
-  {
-    slug: "cms-template",
-    title: "Blog CMS template: headline, excerpt and article layout",
-    excerpt: "A reusable editorial template showing how future CMS-backed posts can look, with placeholder copy ready to replace.",
-    date: "October 04, 2025",
-    tag: "Template",
-    image: students,
+    image: building.url,
   },
 ];
 
 function Blog() {
-  const pathname = useRouterState({ select: (state) => state.location.pathname });
-  if (pathname !== "/blog") return <Outlet />;
-
   const [featured, ...rest] = posts;
   return (
     <>

@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
-import campus from "@/assets/campus.jpg";
-import heritage from "@/assets/heritage.jpg";
-import portrait1 from "@/assets/portrait-1.jpg";
-import portrait2 from "@/assets/portrait-2.jpg";
-import portrait3 from "@/assets/portrait-3.jpg";
+import campus from "@/assets/campus.asset.json";
+import heritage from "@/assets/heritage.asset.json";
+import portrait1 from "@/assets/portrait-1.asset.json";
+import portrait2 from "@/assets/portrait-2.asset.json";
+import portrait3 from "@/assets/portrait-3.asset.json";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 import { Quote } from "lucide-react";
@@ -15,13 +15,13 @@ export const Route = createFileRoute("/about")({
       { name: "description", content: "Our history, vision, mission and the philosophy that has guided Ambassadors College since 1993." },
       { property: "og:title", content: "About Ambassadors College" },
       { property: "og:description", content: "History, vision and mission of Ambassadors College, Ile-Ife." },
-      { property: "og:image", content: campus },
+      { property: "og:image", content: campus.url },
     ],
   }),
   component: About,
 });
 
-const portraits = [portrait1, portrait2, portrait3];
+const portraits = [portrait1.url, portrait2.url, portrait3.url];
 
 
 const proprietors = [
@@ -52,7 +52,7 @@ function About() {
 
       <section className="container mx-auto px-6 pb-20">
         <Reveal>
-          <img src={campus} alt="Ambassadors College campus" className="w-full rounded-2xl shadow-elegant" />
+          <img src={campus.url} alt="Ambassadors College campus" className="w-full rounded-2xl shadow-elegant" />
         </Reveal>
       </section>
 
@@ -149,9 +149,9 @@ function About() {
         </Reveal>
         <div className="mt-14 grid md:grid-cols-3 gap-6">
           {[
-            { name: "Mr. S. O. Omoyewi", role: "Principal", img: portrait1 },
-            { name: "Mr. Fernando A.A.", role: "Vice Principal", img: portrait2 },
-            { name: "Mr. Abdoubou B.O.", role: "Vice Principal", img: portrait3 },
+            { name: "Mr. S. O. Omoyewi", role: "Principal", img: portrait1.url },
+            { name: "Mr. Fernando A.A.", role: "Vice Principal", img: portrait2.url },
+            { name: "Mr. Abdoubou B.O.", role: "Vice Principal", img: portrait3.url },
           ].map((l, i) => (
             <Reveal key={l.name} delay={i * 100}>
               <div className="group bg-card border border-border rounded-2xl overflow-hidden hover-lift h-full">
@@ -198,7 +198,7 @@ function About() {
           <Reveal delay={150} className="lg:col-span-5">
             <div className="relative">
               <div className="img-zoom rounded-3xl overflow-hidden aspect-[4/5] shadow-elegant">
-                <img src={heritage} alt="Ambassadors College community" className="w-full h-full object-cover" />
+                <img src={heritage.url} alt="Ambassadors College community" className="w-full h-full object-cover" />
               </div>
               <div className="absolute -bottom-6 -left-6 hidden md:block bg-[color:var(--gold)] text-primary rounded-2xl px-6 py-4 max-w-[220px] shadow-elegant">
                 <div className="font-display text-2xl leading-tight">For every child.</div>

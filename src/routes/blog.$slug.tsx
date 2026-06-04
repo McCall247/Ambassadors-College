@@ -2,9 +2,9 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 import { ArrowLeft, Calendar, Clock, Share2, Twitter, Facebook, Linkedin } from "lucide-react";
-import students from "@/assets/students.jpg";
-import campus from "@/assets/campus.jpg";
-import building from "@/assets/building.jpg";
+import students from "@/assets/students.asset.json";
+import campus from "@/assets/campus.asset.json";
+import building from "@/assets/building.asset.json";
 
 type Post = {
   slug: string;
@@ -29,7 +29,7 @@ const posts: Post[] = [
     tag: "Student Life",
     author: "Mrs. A. Adewale",
     authorRole: "Sports Mistress",
-    image: students,
+    image: students.url,
     body: [
       "The cool harmattan morning could not dim the energy on the field. From the first whistle of the 100m heats to the closing relay, our four houses — Red, Blue, Green and Yellow — turned the campus into a vibrant arena of skill, sweat and joy.",
       "Inter-House Sports is more than competition. It is one of the clearest expressions of community life at Ambassadors. Senior students mentor juniors through warm-ups; parents and old students return to cheer; and class teachers double as coaches, reminding everyone that excellence is a habit, not an event.",
@@ -46,7 +46,7 @@ const posts: Post[] = [
     tag: "Academics",
     author: "Vice Principal (Academics)",
     authorRole: "Academic Office",
-    image: campus,
+    image: campus.url,
     body: [
       "Speech and Prize-Giving Day is the academic high point of our calendar — the moment when months of quiet study are publicly honoured. This year, awards crossed every subject area and every year group, from JSS1 newcomers to outgoing SSS3 scholars.",
       "Our guest of honour reminded the audience that prizes are signposts, not destinations. The greater work begins when the applause fades and the books reopen the next morning.",
@@ -62,7 +62,7 @@ const posts: Post[] = [
     tag: "Admissions",
     author: "Admissions Office",
     authorRole: "Bursar's Office",
-    image: building,
+    image: building.url,
     body: [
       "Candidates write a single, supervised written assessment in English, Mathematics and general aptitude. Scripts are marked immediately, and results are released the same day — a clear answer for every family who walks in.",
       "On the day, candidates should arrive by 8:30 a.m. with two HB pencils, a clean eraser, a blue or black pen, and a bottle of water. Parents are welcome to wait in the reception lounge.",
@@ -78,7 +78,7 @@ const posts: Post[] = [
     tag: "Inside the school",
     author: "Mr. T. Olarewaju",
     authorRole: "Academic Coordinator",
-    image: campus,
+    image: campus.url,
     body: [
       "Every Ambassador writes in the same customised notebooks — branded with the school crest and ruled to a consistent margin. This small detail produces a surprisingly big effect: a shared standard of presentation across the entire school.",
       "Notebooks are sold through the school venture, alongside textbooks, uniforms and cortina sandals. Families can therefore prepare for resumption in one place, with confidence that every item meets our standard.",
@@ -93,28 +93,11 @@ const posts: Post[] = [
     tag: "Community",
     author: "PTA Secretariat",
     authorRole: "Parent-Teacher Association",
-    image: building,
+    image: building.url,
     body: [
       "The mid-term Open Day is one of the most honest conversations on our calendar. Parents collect mid-term reports in person, sit with form teachers, and walk through every grade with a teacher who knows the child by name.",
       "This term's conversations centred on reading habits at home, screen time and the importance of regular sleep — small disciplines that quietly shape academic results.",
       "The PTA, recognized nationwide by the Federal Ministry of Education, continues to be a serious partner in the life of the school. Every parent is encouraged to attend.",
-    ],
-  },
-  {
-    slug: "cms-template",
-    title: "Blog CMS template: headline, excerpt and article layout",
-    excerpt: "A reusable editorial template showing how future CMS-backed posts can look, with placeholder copy ready to replace.",
-    date: "October 04, 2025",
-    readTime: "5 min read",
-    tag: "Template",
-    author: "Editorial Desk",
-    authorRole: "Ambassadors College",
-    image: students,
-    body: [
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere, lacus vitae finibus laoreet, magna lorem faucibus nibh, vitae dignissim justo lorem non arcu. This opening paragraph is designed to show the featured drop-cap article style.",
-      "Curabitur sed sem at sapien volutpat tincidunt. Suspendisse potenti. Donec euismod, neque in cursus efficitur, lorem mi gravida lorem, vitae feugiat ipsum tortor non urna. Replace this copy with announcements, school stories, interviews or event recaps.",
-      "Aliquam erat volutpat. Praesent vitae lectus sed erat ullamcorper faucibus. Morbi id turpis eget mi dignissim convallis. The template supports a clear title, category, author, reading time, cover image, article body and related posts section.",
-      "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Integer non luctus risus. Add quotes, images or structured sections later when a full CMS is connected.",
     ],
   },
 ];
