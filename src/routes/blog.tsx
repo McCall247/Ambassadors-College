@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, Outlet, useRouterState } from "@tanstack/react-router";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 import students from "@/assets/students.jpg";
@@ -60,9 +60,20 @@ const posts = [
     tag: "Community",
     image: building,
   },
+  {
+    slug: "cms-template",
+    title: "Blog CMS template: headline, excerpt and article layout",
+    excerpt: "A reusable editorial template showing how future CMS-backed posts can look, with placeholder copy ready to replace.",
+    date: "October 04, 2025",
+    tag: "Template",
+    image: students,
+  },
 ];
 
 function Blog() {
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
+  if (pathname !== "/blog") return <Outlet />;
+
   const [featured, ...rest] = posts;
   return (
     <>
