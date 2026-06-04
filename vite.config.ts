@@ -5,19 +5,30 @@
 //      error logger plugins, and sandbox detection (port/host/strictPort).
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
-import { nitro } from "nitro/vite";
 
 export default defineConfig({
-  tanstackStart: {
-    // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
-    // nitro/vite builds from this
-    server: { entry: "server" },
-  },
-  vite: {
-    plugins: [
-      nitro({
-        preset: "netlify",
-      }),
-    ],
-  },
+  // This is a marketing website, so publish prerendered static HTML instead of
+  // relying on a live app/server route to answer page requests.
+  nitro: {
+    static: true,
+    prerender: {
+      crawlLinks: true,
+      failOnError: true,
+      routes: [
+        "/",
+        "/about",
+        "/academics",
+        "/admissions",
+        "/student-life",
+        "/blog",
+        "/blog/inter-house-sports-2026",
+        "/blog/speech-and-prize-giving",
+        "/blog/assessment-day-guide",
+        "/blog/customised-notebook-programme",
+        "/blog/open-day-reflections",
+        "/blog/cms-template",
+        "/contact",
+      ],
+    },
+  } as any,
 });

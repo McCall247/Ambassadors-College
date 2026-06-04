@@ -100,6 +100,23 @@ const posts: Post[] = [
       "The PTA, recognized nationwide by the Federal Ministry of Education, continues to be a serious partner in the life of the school. Every parent is encouraged to attend.",
     ],
   },
+  {
+    slug: "cms-template",
+    title: "Blog CMS template: headline, excerpt and article layout",
+    excerpt: "A reusable editorial template showing how future CMS-backed posts can look, with placeholder copy ready to replace.",
+    date: "October 04, 2025",
+    readTime: "5 min read",
+    tag: "Template",
+    author: "Editorial Desk",
+    authorRole: "Ambassadors College",
+    image: students,
+    body: [
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere, lacus vitae finibus laoreet, magna lorem faucibus nibh, vitae dignissim justo lorem non arcu. This opening paragraph is designed to show the featured drop-cap article style.",
+      "Curabitur sed sem at sapien volutpat tincidunt. Suspendisse potenti. Donec euismod, neque in cursus efficitur, lorem mi gravida lorem, vitae feugiat ipsum tortor non urna. Replace this copy with announcements, school stories, interviews or event recaps.",
+      "Aliquam erat volutpat. Praesent vitae lectus sed erat ullamcorper faucibus. Morbi id turpis eget mi dignissim convallis. The template supports a clear title, category, author, reading time, cover image, article body and related posts section.",
+      "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Integer non luctus risus. Add quotes, images or structured sections later when a full CMS is connected.",
+    ],
+  },
 ];
 
 export const Route = createFileRoute("/blog/$slug")({
