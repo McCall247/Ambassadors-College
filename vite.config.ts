@@ -10,7 +10,6 @@ export default defineConfig({
   // This is a marketing website, so publish prerendered static HTML instead of
   // relying on a live app/server route to answer page requests.
   nitro: {
-    preset: "netlify",
     static: true,
     prerender: {
       crawlLinks: true,
@@ -30,11 +29,6 @@ export default defineConfig({
         "/blog/cms-template",
         "/contact",
       ],
-    },
-    output: {
-      dir: "dist",
-      publicDir: "dist",
-      serverDir: "dist/server",
     },
   } as any,
 });
