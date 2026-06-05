@@ -1,71 +1,20 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
-import students from "@/assets/students.asset.json";
-import campus from "@/assets/campus.asset.json";
-import building from "@/assets/building.asset.json";
 import { ArrowRight, Calendar } from "lucide-react";
+import { posts } from "@/data/posts";
 
-export const Route = createFileRoute("/blog")({
-  head: () => ({
-    meta: [
-      { title: "Blog — Ambassadors College" },
-      { name: "description", content: "Stories, news and announcements from the Ambassadors College community." },
-      { property: "og:title", content: "Ambassadors College Blog" },
-      { property: "og:description", content: "Stories from the Ambassadors College community." },
-      { property: "og:image", content: students.url },
-    ],
-  }),
-  component: Blog,
-});
-
-const posts = [
-  {
-    slug: "inter-house-sports-2026",
-    title: "Inter-House Sports lights up the new term",
-    excerpt: "Four houses, hundreds of athletes, and a campus alive with cheers — our annual sports festival proved once again why community matters.",
-    date: "March 14, 2026",
-    tag: "Student Life",
-    image: students.url,
-  },
-  {
-    slug: "speech-and-prize-giving",
-    title: "Speech & Prize-Giving honours our top scholars",
-    excerpt: "A celebration of academic distinction and character, with awards across all subject areas and year groups.",
-    date: "February 02, 2026",
-    tag: "Academics",
-    image: campus.url,
-  },
-  {
-    slug: "assessment-day-guide",
-    title: "Admissions: what to expect on assessment day",
-    excerpt: "A walk-through of our same-day entrance examination — what to bring, how it's marked, and what comes next.",
-    date: "January 18, 2026",
-    tag: "Admissions",
-    image: building.url,
-  },
-  {
-    slug: "customised-notebook-programme",
-    title: "Inside our customised notebook programme",
-    excerpt: "Why every student writes in the same books — and how it shapes a shared standard of presentation across the school.",
-    date: "December 09, 2025",
-    tag: "Inside the school",
-    image: campus.url,
-  },
-  {
-    slug: "open-day-reflections",
-    title: "PTA reflections from the last open day",
-    excerpt: "Parents and teachers met to discuss progress, raise concerns and shape the term ahead. Highlights from the conversation.",
-    date: "November 22, 2025",
-    tag: "Community",
-    image: building.url,
-  },
-];
-
-function Blog() {
+export default function Blog() {
   const [featured, ...rest] = posts;
   return (
     <>
+      <Helmet>
+        <title>Blog — Ambassadors College</title>
+        <meta name="description" content="Stories, news and announcements from the Ambassadors College community." />
+        <meta property="og:image" content={featured.image} />
+      </Helmet>
+
       <section className="pt-40 pb-16">
         <div className="container mx-auto px-6">
           <Reveal>
@@ -90,7 +39,7 @@ function Blog() {
               </div>
               <h2 className="mt-5 font-display text-3xl md:text-4xl leading-tight">{featured.title}</h2>
               <p className="mt-5 text-muted-foreground leading-relaxed">{featured.excerpt}</p>
-              <Link to="/blog/$slug" params={{ slug: featured.slug }} className="mt-8 story-link inline-flex items-center gap-2 text-primary font-medium">
+              <Link to={`/blog/${featured.slug}`} className="mt-8 story-link inline-flex items-center gap-2 text-primary font-medium">
                 Read article <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
@@ -101,7 +50,7 @@ function Blog() {
       <section className="container mx-auto px-6 py-20 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         {rest.map((p, i) => (
           <Reveal key={p.title} delay={i * 100}>
-            <Link to="/blog/$slug" params={{ slug: p.slug }} className="group h-full flex flex-col bg-card border border-border rounded-2xl overflow-hidden hover-lift">
+            <Link to={`/blog/${p.slug}`} className="group h-full flex flex-col bg-card border border-border rounded-2xl overflow-hidden hover-lift">
               <div className="aspect-[4/3] overflow-hidden">
                 <img src={p.image} alt={p.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
               </div>

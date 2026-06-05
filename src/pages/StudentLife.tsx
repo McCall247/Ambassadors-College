@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { Helmet } from "react-helmet-async";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 import life1 from "@/assets/student-life-1.jpg";
@@ -6,19 +6,6 @@ import life2 from "@/assets/student-life-2.jpg";
 import life3 from "@/assets/student-life-3.jpg";
 import banner from "@/assets/ambassadors-banner.jpg";
 import { Church, Trophy, Scissors, Plane, Home, Users, Music, ShieldCheck, Gavel, Store, NotebookPen } from "lucide-react";
-
-export const Route = createFileRoute("/student-life")({
-  head: () => ({
-    meta: [
-      { title: "Student Life — Ambassadors College" },
-      { name: "description", content: "Spiritual life, co-curricular activities, vocational training, excursions and boarding at Ambassadors College." },
-      { property: "og:title", content: "Student Life at Ambassadors College" },
-      { property: "og:description", content: "A vibrant community shaped by faith, sport, craft and discovery." },
-      { property: "og:image", content: life1 },
-    ],
-  }),
-  component: StudentLife,
-});
 
 const pillars = [
   { icon: Church, t: "Spiritual life", d: "Ambassadors is a Christian school operating on the principles of love, faith, fairness, honesty and holiness. All students participate in the school's religious and spiritual activities; clubs or associations of other religious affiliations are not allowed within the school, while faith outside school is freely practiced." },
@@ -76,10 +63,15 @@ const punishableOffences = [
   "Possession of a cell phone during the school period.",
 ];
 
-function StudentLife() {
+export default function StudentLife() {
   return (
     <>
-      {/* HERO with 2x2 image grid */}
+      <Helmet>
+        <title>Student Life — Ambassadors College</title>
+        <meta name="description" content="Spiritual life, co-curricular activities, vocational training, excursions and boarding at Ambassadors College." />
+        <meta property="og:image" content={life1} />
+      </Helmet>
+
       <section className="relative pt-40 pb-20 overflow-hidden">
         <div className="container mx-auto px-6">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
@@ -107,7 +99,6 @@ function StudentLife() {
         </div>
       </section>
 
-      {/* FOUR PILLARS */}
       <section className="container mx-auto px-6 py-24">
         <div className="grid md:grid-cols-2 gap-6">
           {pillars.map((p, i) => (
@@ -126,7 +117,6 @@ function StudentLife() {
         </div>
       </section>
 
-      {/* BOARDING */}
       <section className="bg-primary text-primary-foreground py-24 relative overflow-hidden">
         <div className="absolute -top-40 -right-40 w-[500px] h-[500px] rounded-full bg-[color:var(--gold)]/10 blur-3xl" />
         <div className="relative container mx-auto px-6 grid lg:grid-cols-2 gap-14 items-center">
@@ -167,7 +157,6 @@ function StudentLife() {
         </div>
       </section>
 
-      {/* NOTEBOOKS + VENTURES */}
       <section className="container mx-auto px-6 py-24 grid md:grid-cols-2 gap-6">
         <Reveal>
           <div className="bg-card border border-border rounded-2xl p-8 md:p-10 h-full hover-lift">
@@ -194,7 +183,6 @@ function StudentLife() {
         </Reveal>
       </section>
 
-      {/* RULES */}
       <section className="container mx-auto px-6 py-24">
         <Reveal>
           <div className="flex items-center gap-3 text-primary mb-5">
@@ -217,7 +205,6 @@ function StudentLife() {
         </div>
       </section>
 
-      {/* PUNISHMENT */}
       <section className="bg-primary text-primary-foreground py-24">
         <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-14">
           <Reveal>
@@ -254,7 +241,6 @@ function StudentLife() {
         </div>
       </section>
 
-      {/* PTA + OPEN DAY */}
       <section className="bg-secondary/40 py-24">
         <div className="container mx-auto px-6 grid md:grid-cols-2 gap-6">
           <Reveal>
@@ -283,7 +269,6 @@ function StudentLife() {
         </div>
       </section>
 
-      {/* SCHOOL ANTHEM — full four verses */}
       <section className="container mx-auto px-6 py-24">
         <Reveal>
           <div className="text-center max-w-3xl mx-auto mb-14">

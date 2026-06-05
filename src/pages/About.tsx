@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { Helmet } from "react-helmet-async";
 import campus from "@/assets/campus.asset.json";
 import heritage from "@/assets/heritage.asset.json";
 import portrait1 from "@/assets/portrait-1.asset.json";
@@ -8,21 +8,7 @@ import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 import { Quote } from "lucide-react";
 
-export const Route = createFileRoute("/about")({
-  head: () => ({
-    meta: [
-      { title: "About — Ambassadors College" },
-      { name: "description", content: "Our history, vision, mission and the philosophy that has guided Ambassadors College since 1993." },
-      { property: "og:title", content: "About Ambassadors College" },
-      { property: "og:description", content: "History, vision and mission of Ambassadors College, Ile-Ife." },
-      { property: "og:image", content: campus.url },
-    ],
-  }),
-  component: About,
-});
-
 const portraits = [portrait1.url, portrait2.url, portrait3.url];
-
 
 const proprietors = [
   "Pastor (Prof.) Akin Agboola",
@@ -33,9 +19,16 @@ const proprietors = [
   "Prof. (Mrs.) M. O. Afolabi",
 ];
 
-function About() {
+export default function About() {
   return (
     <>
+      <Helmet>
+        <title>About — Ambassadors College</title>
+        <meta name="description" content="Our history, vision, mission and the philosophy that has guided Ambassadors College since 1993." />
+        <meta property="og:title" content="About Ambassadors College" />
+        <meta property="og:image" content={campus.url} />
+      </Helmet>
+
       <section className="relative pt-40 pb-20 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-secondary/60 to-background" />
         <div className="relative container mx-auto px-6">
@@ -171,7 +164,6 @@ function About() {
           <p className="mt-8 text-xs text-muted-foreground italic">Portrait placeholders — replace with official photography when available.</p>
         </Reveal>
       </section>
-
 
       <section className="bg-secondary/40 py-24">
         <div className="container mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">

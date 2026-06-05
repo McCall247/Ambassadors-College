@@ -1,21 +1,8 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { Helmet } from "react-helmet-async";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 import building from "@/assets/building.asset.json";
 import { GraduationCap, FlaskConical, Globe2, Music, Trophy, Heart, BookOpen, Microscope, Laptop, CheckCircle2, NotebookPen, Store } from "lucide-react";
-
-export const Route = createFileRoute("/academics")({
-  head: () => ({
-    meta: [
-      { title: "Academics — Ambassadors College" },
-      { name: "description", content: "Junior and senior secondary curriculum, co-curricular activities and the academic life at Ambassadors College." },
-      { property: "og:title", content: "Academics at Ambassadors College" },
-      { property: "og:description", content: "Curriculum and student life at Ambassadors College, Ile-Ife." },
-      { property: "og:image", content: building.url },
-    ],
-  }),
-  component: Academics,
-});
 
 const juniorSubjects = [
   "English Language", "Mathematics", "Basic Science", "Basic Technology",
@@ -32,9 +19,15 @@ const seniorSubjects = [
   "Book-Keeping", "Fine-Arts",
 ];
 
-function Academics() {
+export default function Academics() {
   return (
     <>
+      <Helmet>
+        <title>Academics — Ambassadors College</title>
+        <meta name="description" content="Junior and senior secondary curriculum, co-curricular activities and the academic life at Ambassadors College." />
+        <meta property="og:image" content={building.url} />
+      </Helmet>
+
       <section className="relative pt-40 pb-20">
         <div className="container mx-auto px-6">
           <Reveal>
@@ -125,7 +118,6 @@ function Academics() {
         </div>
       </section>
 
-      {/* FACILITIES */}
       <section className="container mx-auto px-6 py-24">
         <Reveal>
           <div className="max-w-2xl">
@@ -150,7 +142,6 @@ function Academics() {
         </div>
       </section>
 
-      {/* ASSESSMENT */}
       <section className="bg-primary text-primary-foreground py-24">
         <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-14">
           <Reveal>
@@ -181,7 +172,6 @@ function Academics() {
         </div>
       </section>
 
-      {/* NOTEBOOKS & VENTURES */}
       <section className="container mx-auto px-6 py-24 grid md:grid-cols-2 gap-6">
         <Reveal>
           <div className="bg-card border border-border rounded-2xl p-8 md:p-10 h-full hover-lift">

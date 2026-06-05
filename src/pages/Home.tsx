@@ -1,4 +1,5 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 import { ArrowRight, ArrowUpRight, BookOpen, Award, Users, Sparkles, Plane, Scissors, Home as HomeIcon, FlaskConical, Church, Trophy } from "lucide-react";
 import students from "@/assets/students.asset.json";
 import campus from "@/assets/campus.asset.json";
@@ -11,19 +12,6 @@ import portrait1 from "@/assets/portrait-1.asset.json";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 
-export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Ambassadors College — Pursuit of Excellence" },
-      { name: "description", content: "A co-educational Christian secondary school in Ile-Ife, Nigeria. Nurturing students academically, morally and spiritually since 1993." },
-      { property: "og:title", content: "Ambassadors College — Pursuit of Excellence" },
-      { property: "og:description", content: "A co-educational Christian secondary school in Ile-Ife since 1993." },
-      { property: "og:image", content: campus.url },
-    ],
-  }),
-  component: Home,
-});
-
 const marqueeWords = [
   "Pursuit of Excellence",
   "Established 1993",
@@ -33,9 +21,17 @@ const marqueeWords = [
   "Christian Co-Educational",
 ];
 
-function Home() {
+export default function Home() {
   return (
     <>
+      <Helmet>
+        <title>Ambassadors College — Pursuit of Excellence</title>
+        <meta name="description" content="A co-educational Christian secondary school in Ile-Ife, Nigeria. Nurturing students academically, morally and spiritually since 1993." />
+        <meta property="og:title" content="Ambassadors College — Pursuit of Excellence" />
+        <meta property="og:description" content="A co-educational Christian secondary school in Ile-Ife since 1993." />
+        <meta property="og:image" content={campus.url} />
+      </Helmet>
+
       {/* HERO */}
       <section className="relative min-h-screen flex items-end overflow-hidden grain">
         <div className="absolute inset-0">
@@ -68,8 +64,7 @@ function Home() {
             </div>
           </div>
         </div>
-        {/* scroll hint */}
-        <div className="absolute bottom-6 right-6 hidden md:flex items-center gap-3 text-primary-foreground/70 text-[11px] tracking-[0.3em] uppercase rotate-0">
+        <div className="absolute bottom-6 right-6 hidden md:flex items-center gap-3 text-primary-foreground/70 text-[11px] tracking-[0.3em] uppercase">
           <span className="h-px w-12 bg-primary-foreground/40" /> scroll
         </div>
       </section>
@@ -171,7 +166,7 @@ function Home() {
         </div>
       </section>
 
-      {/* SPLIT FEATURE — HERITAGE */}
+      {/* HERITAGE */}
       <section className="py-28">
         <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
           <Reveal>
@@ -241,7 +236,7 @@ function Home() {
         </div>
       </section>
 
-      {/* GALLERY COLLAGE */}
+      {/* GALLERY */}
       <section className="container mx-auto px-6 py-28">
         <Reveal>
           <div className="flex items-end justify-between flex-wrap gap-6 mb-14">
@@ -256,8 +251,6 @@ function Home() {
             </Link>
           </div>
         </Reveal>
-
-        {/* Equal-height image grid */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-5">
           {[
             { src: banner, alt: "Ambassadors College students" },
@@ -273,11 +266,10 @@ function Home() {
           ))}
         </div>
 
-        {/* Anthem quote card under gallery */}
         <Reveal delay={300}>
           <div className="mt-5 bg-primary text-primary-foreground rounded-2xl p-8 md:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
             <div className="flex items-start gap-5">
-              <Quote />
+              <QuoteIcon />
               <div>
                 <p className="font-display text-2xl md:text-3xl leading-snug italic">"Forward ever, backward never."</p>
                 <div className="mt-3 text-xs tracking-[0.3em] uppercase opacity-70">— School anthem</div>
@@ -289,7 +281,6 @@ function Home() {
           </div>
         </Reveal>
       </section>
-
 
       {/* ANTHEM TEASER */}
       <section className="bg-secondary/40 py-28">
@@ -318,13 +309,12 @@ function Home() {
         </div>
       </section>
 
-      {/* CTA */}
       <CTABanner />
     </>
   );
 }
 
-function Quote() {
+function QuoteIcon() {
   return (
     <svg className="h-8 w-8 text-[color:var(--gold)]" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
       <path d="M9.13 8.36C7.13 9.27 6 11.07 6 13.5V18h5v-5H8.5c0-1.5.83-2.67 2.5-3.5l-1.87-1.14zm8 0c-2 .91-3.13 2.71-3.13 5.14V18h5v-5h-2.5c0-1.5.83-2.67 2.5-3.5l-1.87-1.14z"/>

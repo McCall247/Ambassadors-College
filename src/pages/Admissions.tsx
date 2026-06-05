@@ -1,21 +1,9 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 import { ArrowRight, Calendar, ClipboardCheck, GraduationCap, Shirt, BookMarked, Heart, Clock } from "lucide-react";
 import banner from "@/assets/ambassadors-banner.jpg";
-
-export const Route = createFileRoute("/admissions")({
-  head: () => ({
-    meta: [
-      { title: "Admissions — Ambassadors College" },
-      { name: "description", content: "Admission policy, fees, uniform requirements and school hours at Ambassadors College, Ile-Ife." },
-      { property: "og:title", content: "Admissions — Ambassadors College" },
-      { property: "og:description", content: "How to apply, fees, uniform and what to expect." },
-      { property: "og:image", content: banner },
-    ],
-  }),
-  component: Admissions,
-});
 
 const steps = [
   { icon: ClipboardCheck, t: "Obtain a form", d: "Application forms are available at the college bursar's office throughout the admission window." },
@@ -31,9 +19,15 @@ const uniform = [
   { label: "SSS Male", desc: "White shirt taped maroon, maroon trousers, maroon long tie, brown cortina sandals." },
 ];
 
-function Admissions() {
+export default function Admissions() {
   return (
     <>
+      <Helmet>
+        <title>Admissions — Ambassadors College</title>
+        <meta name="description" content="Admission policy, fees, uniform requirements and school hours at Ambassadors College, Ile-Ife." />
+        <meta property="og:image" content={banner} />
+      </Helmet>
+
       <section className="relative pt-40 pb-24 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-secondary/60 to-background" />
         <div className="relative container mx-auto px-6 grid lg:grid-cols-5 gap-12 items-end">
@@ -56,7 +50,6 @@ function Admissions() {
         </div>
       </section>
 
-      {/* STEPS */}
       <section className="container mx-auto px-6 py-24">
         <Reveal>
           <div className="flex items-end justify-between flex-wrap gap-6 mb-14">
@@ -81,7 +74,6 @@ function Admissions() {
         </div>
       </section>
 
-      {/* FEES */}
       <section className="bg-primary text-primary-foreground py-24">
         <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-14 items-center">
           <Reveal>
@@ -111,7 +103,6 @@ function Admissions() {
         </div>
       </section>
 
-      {/* UNIFORM */}
       <section className="container mx-auto px-6 py-24">
         <Reveal>
           <div className="flex items-center gap-3 text-primary mb-5">
@@ -145,7 +136,6 @@ function Admissions() {
         </Reveal>
       </section>
 
-      {/* TEXTBOOKS + HOURS + HEALTH */}
       <section className="bg-secondary/40 py-24">
         <div className="container mx-auto px-6 grid md:grid-cols-3 gap-6">
           {[

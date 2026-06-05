@@ -1,22 +1,10 @@
-import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
+import { Helmet } from "react-helmet-async";
 import { Reveal } from "@/components/Reveal";
 import { MapPin, Phone, Mail, Clock, Send } from "lucide-react";
 import { toast } from "sonner";
 
-export const Route = createFileRoute("/contact")({
-  head: () => ({
-    meta: [
-      { title: "Contact — Ambassadors College" },
-      { name: "description", content: "Visit, call or write to Ambassadors College, Ile-Ife. Admissions enquiries welcome." },
-      { property: "og:title", content: "Contact Ambassadors College" },
-      { property: "og:description", content: "Get in touch with our admissions team." },
-    ],
-  }),
-  component: Contact,
-});
-
-function Contact() {
+export default function Contact() {
   const [sending, setSending] = useState(false);
 
   function onSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -31,6 +19,11 @@ function Contact() {
 
   return (
     <>
+      <Helmet>
+        <title>Contact — Ambassadors College</title>
+        <meta name="description" content="Visit, call or write to Ambassadors College, Ile-Ife. Admissions enquiries welcome." />
+      </Helmet>
+
       <section className="pt-40 pb-16">
         <div className="container mx-auto px-6">
           <Reveal>
