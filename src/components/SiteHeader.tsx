@@ -1,4 +1,4 @@
-import { Link, useRouterState } from "@tanstack/react-router";
+import { Link, useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import logo from "@/assets/logo.asset.json";
@@ -16,9 +16,8 @@ const nav = [
 export function SiteHeader() {
   const [scrolledRaw, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const { pathname } = useLocation();
   const isHome = pathname === "/";
-  // On non-home pages, always render the solid/blurred header so menu text is legible.
   const scrolled = scrolledRaw || !isHome;
 
   useEffect(() => {
@@ -51,21 +50,24 @@ export function SiteHeader() {
         </Link>
 
         <nav className="hidden lg:flex items-center gap-7">
-          {nav.map((n) => (
-            <Link
-              key={n.to}
-              to={n.to}
-              className={`story-link text-sm font-medium transition-colors ${
-                scrolled
-                  ? "text-foreground/80 hover:text-primary"
-                  : "text-white hover:text-primary"
-              }`}
-              activeProps={{ className: scrolled ? "text-primary" : "text-[color:var(--gold)]" }}
-              activeOptions={{ exact: n.to === "/" }}
-            >
-              {n.label}
-            </Link>
-          ))}
+          {nav.map((n) => {
+            const active = n.to === "/" ? pathname === "/" : pathname.startsWith(n.to);
+            return (
+              <Link
+                key={n.to}
+                to={n.to}
+                className={`story-link text-sm font-medium transition-colors ${
+                  active
+                    ? scrolled ? "text-primary" : "text-[color:var(--gold)]"
+                    : scrolled
+                      ? "text-foreground/80 hover:text-primary"
+                      : "text-white hover:text-primary"
+                }`}
+              >
+                {n.label}
+              </Link>
+            );
+          })}
           <Link
             to="/admissions"
             className={`inline-flex items-center px-5 py-2.5 rounded-full text-sm font-medium hover-lift transition-colors ${
