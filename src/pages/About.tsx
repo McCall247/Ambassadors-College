@@ -143,7 +143,6 @@ export default function About() {
         <div className="mt-14 grid md:grid-cols-3 gap-6">
           {[
             { name: "Mr. S. O. Omoyeni", role: "Principal", img: portrait1.url },
-            { name: "Mr. Fernando A.A.", role: "Vice Principal", img: portrait2.url },
             { name: "Mr. Abdoubou B.O.", role: "Vice Principal", img: portrait3.url },
           ].map((l, i) => (
             <Reveal key={l.name} delay={i * 100}>
