@@ -1,7 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
-import building from "@/assets/building.asset.json";
+const building = { url: "/building.jpg" };
 import { GraduationCap, FlaskConical, Globe2, Music, Trophy, Heart, BookOpen, Microscope, Laptop, CheckCircle2, NotebookPen, Store } from "lucide-react";
 
 const juniorSubjects = [

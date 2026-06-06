@@ -3,7 +3,7 @@ import { Helmet } from "react-helmet-async";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 import { ArrowRight, Calendar, ClipboardCheck, GraduationCap, Shirt, BookMarked, Heart, Clock } from "lucide-react";
-import banner from "@/assets/ambassadors-banner.jpg";
+const banner = "/ambassadors-banner.jpg";
 
 const steps = [
   { icon: ClipboardCheck, t: "Obtain a form", d: "Application forms are available at the college bursar's office throughout the admission window." },

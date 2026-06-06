@@ -1,7 +1,8 @@
 import { Link, useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/logo.asset.json";
+
+const logo = { url: "/logo.jpg" };
 
 const nav = [
   { to: "/", label: "Home" },
@@ -38,7 +39,9 @@ export function SiteHeader() {
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3 group">
-          <img src={logo.url} alt="Ambassadors College crest" className="h-11 w-11 object-contain transition-transform duration-500 group-hover:rotate-[8deg]" />
+          <span className="inline-flex items-center justify-center h-12 w-12 bg-white rounded-xl shadow-md ring-1 ring-black/5 p-1.5">
+            <img src={logo.url} alt="Ambassadors College crest" className="h-full w-full object-contain transition-transform duration-500 group-hover:rotate-[8deg]" />
+          </span>
           <div className="leading-tight">
             <div className={`font-display text-lg font-semibold transition-colors ${scrolled ? "text-primary" : "text-white"}`}>
               Ambassadors College
@@ -69,14 +72,10 @@ export function SiteHeader() {
             );
           })}
           <Link
-            to="/admissions"
-            className={`inline-flex items-center px-5 py-2.5 rounded-full text-sm font-medium hover-lift transition-colors ${
-              scrolled
-                ? "bg-primary text-primary-foreground"
-                : "bg-white text-primary hover:bg-[color:var(--gold)]"
-            }`}
+            to="/contact"
+            className="inline-flex items-center px-5 py-2.5 rounded-full text-sm font-medium hover-lift bg-primary text-primary-foreground hover:bg-primary/90 transition-colors"
           >
-            Apply
+            Contact us
           </Link>
         </nav>
 
