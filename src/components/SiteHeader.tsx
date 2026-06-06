@@ -2,7 +2,7 @@ import { Link, useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 
-const logo = { url: "/logo.jpg" };
+const logo = { url: "/logo.png" };
 
 const nav = [
   { to: "/", label: "Home" },
@@ -11,7 +11,6 @@ const nav = [
   { to: "/student-life", label: "Student Life" },
   { to: "/admissions", label: "Admissions" },
   { to: "/blog", label: "Blog" },
-  { to: "/contact", label: "Contact" },
 ];
 
 export function SiteHeader() {
@@ -39,8 +38,8 @@ export function SiteHeader() {
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3 group">
-          <span className="inline-flex items-center justify-center h-12 w-12 bg-white rounded-xl shadow-md ring-1 ring-black/5 p-1.5">
-            <img src={logo.url} alt="Ambassadors College crest" className="h-full w-full object-contain transition-transform duration-500 group-hover:rotate-[8deg]" />
+          <span className="inline-flex items-center justify-center h-12 w-12">
+            <img src={logo.url} alt="Ambassadors College crest" className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.01]" />
           </span>
           <div className="leading-tight">
             <div className={`font-display text-lg font-semibold transition-colors ${scrolled ? "text-primary" : "text-white"}`}>
