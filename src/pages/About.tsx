@@ -1,9 +1,9 @@
 import { Helmet } from "react-helmet-async";
-import campus from "@/assets/campus.asset.json";
-import heritage from "@/assets/heritage.asset.json";
-import portrait1 from "@/assets/portrait-1.asset.json";
-import portrait2 from "@/assets/portrait-2.asset.json";
-import portrait3 from "@/assets/portrait-3.asset.json";
+const campus = { url: "/campus.jpg" };
+const heritage = { url: "/heritage.jpg" };
+const portrait1 = { url: "/portrait-1.jpg" };
+const portrait2 = { url: "/portrait-2.jpg" };
+const portrait3 = { url: "/portrait-3.jpg" };
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 import { Quote } from "lucide-react";
