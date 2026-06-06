@@ -37,9 +37,9 @@ export function SiteHeader() {
       style={scrolled ? { backdropFilter: "blur(11px)", WebkitBackdropFilter: "blur(11px)" } : undefined}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-3 group">
-          <span className="inline-flex items-center justify-center h-12 w-12">
-            <img src={logo.url} alt="Ambassadors College crest" className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.01]" />
+        <Link to="/" className="flex items-center gap-3 group transition-transform duration-500 group-hover:scale-[1.02] hover:scale-[1.02]">
+          <span className="inline-flex items-center justify-center h-10 w-10 rounded-xl bg-white shadow-sm ring-1 ring-black/5 p-1.5">
+            <img src={logo.url} alt="Ambassadors College crest" className="h-full w-full object-contain" />
           </span>
           <div className="leading-tight">
             <div className={`font-display text-lg font-semibold transition-colors ${scrolled ? "text-primary" : "text-white"}`}>
