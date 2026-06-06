@@ -1,6 +1,6 @@
-import students from "@/assets/students.asset.json";
-import campus from "@/assets/campus.asset.json";
-import building from "@/assets/building.asset.json";
+const students = { url: "/students.jpg" };
+const campus = { url: "/campus.jpg" };
+const building = { url: "/building.jpg" };
 
 export type Post = {
   slug: string;
