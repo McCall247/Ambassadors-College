@@ -1,10 +1,10 @@
 import { Helmet } from "react-helmet-async";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
-import life1 from "@/assets/student-life-1.jpg";
-import life2 from "@/assets/student-life-2.jpg";
-import life3 from "@/assets/student-life-3.jpg";
-import banner from "@/assets/ambassadors-banner.jpg";
+const life1 = "/student-life-1.jpg";
+const life2 = "/student-life-2.jpg";
+const life3 = "/student-life-3.jpg";
+const banner = "/ambassadors-banner.jpg";
 import { Church, Trophy, Scissors, Plane, Home, Users, Music, ShieldCheck, Gavel, Store, NotebookPen } from "lucide-react";
 
 const pillars = [
