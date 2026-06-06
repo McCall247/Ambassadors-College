@@ -138,7 +138,8 @@ export default function About() {
                 </div>
               ))}
             </div>
-
+          </Reveal>
+        </div>
       </section>
 
       <section className="container mx-auto px-6 py-24">
@@ -166,7 +167,6 @@ export default function About() {
             </Reveal>
           ))}
         </div>
-       
       </section>
 
       <section className="bg-secondary/40 py-24">
