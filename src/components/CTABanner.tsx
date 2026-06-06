@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
-import students from "@/assets/students.asset.json";
+const students = { url: "/students.jpg" };
 
 interface CTABannerProps {
   eyebrow?: string;
