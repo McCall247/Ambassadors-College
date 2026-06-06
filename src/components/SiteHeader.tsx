@@ -1,7 +1,8 @@
 import { Link, useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/logo.asset.json";
+
+const logo = { url: "/logo.jpg" };
 
 const nav = [
   { to: "/", label: "Home" },
