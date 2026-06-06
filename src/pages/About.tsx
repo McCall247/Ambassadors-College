@@ -62,7 +62,7 @@ export default function About() {
               to salvage it by sharing their knowledge, training and experience.
             </p>
             <p>
-              ACL is a co-educational secondary institution with boarding facilities and day options for
+              ACI is a co-educational secondary institution with boarding facilities and day options for
               students. The college, approved by the government, was established to develop students
               academically, morally and to make them socially adaptable. The management strives to
               inculcate excellence in every sphere of life.
