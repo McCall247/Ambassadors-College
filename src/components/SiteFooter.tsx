@@ -6,8 +6,10 @@ export function SiteFooter() {
     <footer className="bg-primary text-primary-foreground mt-24">
       <div className="container mx-auto px-6 py-16 grid md:grid-cols-4 gap-10">
         <div className="md:col-span-2 space-y-4">
-          <div className="flex items-center gap-3">
-            <img src={logo.url} alt="" className="h-12 w-12 object-contain" />
+          <div className="flex items-center gap-3 group transition-transform duration-500 hover:scale-[1.02]">
+            <span className="inline-flex items-center justify-center h-11 w-11 rounded-xl bg-white shadow-sm p-1.5">
+              <img src={logo.url} alt="" className="h-full w-full object-contain" />
+            </span>
             <div>
               <div className="font-display text-xl">Ambassadors College</div>
               <div className="text-xs tracking-[0.2em] uppercase opacity-70">Pursuit of Excellence</div>
@@ -34,7 +36,7 @@ export function SiteFooter() {
           <ul className="space-y-2 text-sm opacity-80">
             <li>Ile-Ife, Osun State</li>
             <li>Nigeria</li>
-            <li>info@ambassadorscollege.ng</li>
+            <li>info@ambassadorsschoolsife.com</li>
           </ul>
         </div>
       </div>
