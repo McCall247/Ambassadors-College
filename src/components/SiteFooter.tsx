@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logo from "@/assets/logo.asset.json";
+const logo = { url: "/logo.jpg" };
 
 export function SiteFooter() {
   return (
