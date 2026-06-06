@@ -36,7 +36,7 @@ export function SiteFooter() {
           <ul className="space-y-2 text-sm opacity-80">
             <li>Ile-Ife, Osun State</li>
             <li>Nigeria</li>
-            <li>info@ambassadorscollege.ng</li>
+            <li>info@ambassadorsschoolsife.com</li>
           </ul>
         </div>
       </div>
