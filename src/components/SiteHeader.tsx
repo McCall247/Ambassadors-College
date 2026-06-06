@@ -72,14 +72,10 @@ export function SiteHeader() {
             );
           })}
           <Link
-            to="/admissions"
-            className={`inline-flex items-center px-5 py-2.5 rounded-full text-sm font-medium hover-lift transition-colors ${
-              scrolled
-                ? "bg-primary text-primary-foreground"
-                : "bg-white text-primary hover:bg-[color:var(--gold)]"
-            }`}
+            to="/contact"
+            className="inline-flex items-center px-5 py-2.5 rounded-full text-sm font-medium hover-lift bg-primary text-primary-foreground hover:bg-primary/90 transition-colors"
           >
-            Apply
+            Contact us
           </Link>
         </nav>
 
