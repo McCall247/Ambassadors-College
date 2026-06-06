@@ -7,7 +7,7 @@ export function SiteFooter() {
       <div className="container mx-auto px-6 py-16 grid md:grid-cols-4 gap-10">
         <div className="md:col-span-2 space-y-4">
           <div className="flex items-center gap-3">
-            <img src={logo.url} alt="" className="h-12 w-12 object-contain bg-primary-foreground/10 rounded-md p-1" />
+            <img src={logo.url} alt="" className="h-12 w-12 object-contain bg-white rounded-md p-1 shadow-lg ring-1 ring-white/10" />
             <div>
               <div className="font-display text-xl">Ambassadors College</div>
               <div className="text-xs tracking-[0.2em] uppercase opacity-70">Pursuit of Excellence</div>
