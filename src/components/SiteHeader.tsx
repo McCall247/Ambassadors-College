@@ -39,8 +39,9 @@ export function SiteHeader() {
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3 group">
-          <img src={logo.url} alt="Ambassadors College crest" className="h-11 w-11 object-contain transition-transform duration-500 group-hover:rotate-[8deg]" />
-          <div className="leading-tight">
+          <span className="inline-flex items-center justify-center h-12 w-12 bg-white rounded-xl shadow-md ring-1 ring-black/5 p-1.5">
+            <img src={logo.url} alt="Ambassadors College crest" className="h-full w-full object-contain transition-transform duration-500 group-hover:rotate-[8deg]" />
+          </span>
             <div className={`font-display text-lg font-semibold transition-colors ${scrolled ? "text-primary" : "text-white"}`}>
               Ambassadors College
             </div>
