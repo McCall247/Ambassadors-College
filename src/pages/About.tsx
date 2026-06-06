@@ -56,7 +56,7 @@ export default function About() {
         <Reveal delay={100} className="md:col-span-2">
           <div className="space-y-5 text-foreground/85 leading-relaxed">
             <p>
-              The Ambassadors College Life (ACL) is a private institution established on October 4, 1993
+              The Ambassadors College Ife (ACI) is a private institution established on October 4, 1993
               by three couples who are educationists, well-meaning professionals and Christian leaders.
               They were burdened with the prevailing decadence in Nigeria's educational system and set out
               to salvage it by sharing their knowledge, training and experience.
