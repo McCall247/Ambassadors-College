@@ -1,14 +1,14 @@
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowRight, ArrowUpRight, BookOpen, Award, Users, Sparkles, Plane, Scissors, Home as HomeIcon, FlaskConical, Church, Trophy } from "lucide-react";
-import students from "@/assets/students.asset.json";
-import campus from "@/assets/campus.asset.json";
-import building from "@/assets/building.asset.json";
-import banner from "@/assets/ambassadors-banner.jpg";
-import life1 from "@/assets/student-life-1.jpg";
-import life2 from "@/assets/student-life-2.jpg";
-import life3 from "@/assets/student-life-3.jpg";
-import portrait1 from "@/assets/portrait-1.asset.json";
+const students = { url: "/students.jpg" };
+const campus = { url: "/campus.jpg" };
+const building = { url: "/building.jpg" };
+const banner = "/ambassadors-banner.jpg";
+const life1 = "/student-life-1.jpg";
+const life2 = "/student-life-2.jpg";
+const life3 = "/student-life-3.jpg";
+const portrait1 = { url: "/portrait-1.jpg" };
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 
