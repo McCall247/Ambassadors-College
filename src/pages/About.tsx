@@ -2,13 +2,22 @@ import { Helmet } from "react-helmet-async";
 const campus = { url: "/campus.jpg" };
 const heritage = { url: "/heritage.jpg" };
 const portrait1 = { url: "/portrait-1.jpg" };
-const portrait2 = { url: "/pst.dr.orioke.jpg" };
+const dr_orioke = { url: "/pst.dr.orioke.jpg" }; // Explicit new image variable
 const portrait3 = { url: "/portrait-3.jpg" };
+const mrs_orioke = { url: "/portrait-2.jpg" }; // Keeps portrait-2 dedicated to Mrs. Dunni Orioke
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 import { Quote } from "lucide-react";
 
-const portraits = [portrait1.url, portrait2.url, portrait3.url];
+// Explicit sequential mapping matching the proprietors array order
+const portraits = [
+  portrait1.url,  // 1. Pastor (Prof.) Akin Agboola
+  dr_orioke.url,  // 2. Pastor (Dr.) Odun Orioke
+  portrait3.url,  // 3. Rev. (Prof.) E.R.I. Afolabi
+  portrait1.url,  // 4. Mrs. I. O. Agboola
+  mrs_orioke.url, // 5. Pastor (Mrs.) Dunni Orioke
+  portrait3.url   // 6. Prof. (Mrs.) M. O. Afolabi
+];
 
 const proprietors = [
   "Pastor (Prof.) Akin Agboola",
@@ -116,8 +125,8 @@ export default function About() {
                 <div key={p} className="group lift-on-hover">
                   <div className="img-zoom relative aspect-[4/5] rounded-2xl overflow-hidden bg-primary-foreground/10 border border-primary-foreground/15">
                     <img
-                      src={portraits[i % portraits.length]}
-                      alt={`${p} — founding proprietor portrait placeholder`}
+                      src={portraits[i]}
+                      alt={`${p} — founding proprietor portrait`}
                       className="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent" />
