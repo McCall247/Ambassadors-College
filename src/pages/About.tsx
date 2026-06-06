@@ -138,9 +138,7 @@ export default function About() {
                 </div>
               ))}
             </div>
-            <p className="mt-6 text-xs opacity-60 italic">Portrait placeholders — replace with official photography when available.</p>
-          </Reveal>
-        </div>
+
       </section>
 
       <section className="container mx-auto px-6 py-24">
@@ -168,9 +166,7 @@ export default function About() {
             </Reveal>
           ))}
         </div>
-        <Reveal delay={400}>
-          <p className="mt-8 text-xs text-muted-foreground italic">Portrait placeholders — replace with official photography when available.</p>
-        </Reveal>
+       
       </section>
 
       <section className="bg-secondary/40 py-24">
