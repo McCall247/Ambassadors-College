@@ -118,7 +118,7 @@ export default function Home() {
             <div className="mt-8 flex items-center gap-4">
               <span className="accent-rule" />
               <div>
-                <div className="font-display text-lg">Mr. S. O. Omoyewi</div>
+                <div className="font-display text-lg">Mr. S. O. Omoyeni</div>
                 <div className="text-xs tracking-[0.25em] uppercase text-muted-foreground mt-1">Principal · Ambassadors College</div>
               </div>
             </div>
