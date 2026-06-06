@@ -129,8 +129,7 @@ export default function About() {
                 </div>
               ))}
             </div>
-            <p className="mt-6 text-xs opacity-60 italic">Portrait placeholders — replace with official photography when available.</p>
-          </Reveal>
+       
         </div>
       </section>
 
