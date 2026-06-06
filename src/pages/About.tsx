@@ -2,7 +2,7 @@ import { Helmet } from "react-helmet-async";
 const campus = { url: "/campus.jpg" };
 const heritage = { url: "/heritage.jpg" };
 const portrait1 = { url: "/portrait-1.jpg" };
-const portrait2 = { url: "/portrait-2.jpg" };
+const portrait2 = { url: "/pst.dr.orioke.jpg" };
 const portrait3 = { url: "/portrait-3.jpg" };
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
