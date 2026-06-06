@@ -39,11 +39,8 @@ export function CTABanner({
             </h2>
             <p className="mt-8 text-lg opacity-90 max-w-xl">{description}</p>
             <div className="mt-10 flex flex-wrap gap-4">
-              <Link to="/admissions" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-primary-foreground text-primary font-medium hover-lift">
-                Begin Application <ArrowRight className="h-4 w-4" />
-              </Link>
-              <Link to="/contact" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 transition-colors">
-                Speak to the Bursar
+              <Link to="/contact" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-primary-foreground text-primary font-medium hover-lift">
+                Contact us <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
           </div>
