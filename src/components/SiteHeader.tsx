@@ -42,6 +42,7 @@ export function SiteHeader() {
           <span className="inline-flex items-center justify-center h-12 w-12 bg-white rounded-xl shadow-md ring-1 ring-black/5 p-1.5">
             <img src={logo.url} alt="Ambassadors College crest" className="h-full w-full object-contain transition-transform duration-500 group-hover:rotate-[8deg]" />
           </span>
+          <div className="leading-tight">
             <div className={`font-display text-lg font-semibold transition-colors ${scrolled ? "text-primary" : "text-white"}`}>
               Ambassadors College
             </div>
