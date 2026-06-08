@@ -89,7 +89,8 @@ export default function Contact() {
               <Field label="Full name" name="name" required />
               <Field label="Email" name="email" type="email" required />
             </div>
-            <Field label="Subject" name="subject" />
+            {/* Using _subject tell Formspree to map this value to your Gmail subject line */}
+            <Field label="Subject" name="_subject" />
             <div>
               <label className="text-xs tracking-[0.2em] uppercase text-muted-foreground">Message</label>
               <textarea name="message" rows={5} required className="mt-2 w-full bg-background border border-border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition" />
