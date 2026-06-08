@@ -7,14 +7,36 @@ import { toast } from "sonner";
 export default function Contact() {
   const [sending, setSending] = useState(false);
 
-  function onSubmit(e: React.FormEvent<HTMLFormElement>) {
+  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setSending(true);
-    setTimeout(() => {
+
+    const formElement = e.currentTarget;
+    const formData = new FormData(formElement);
+    const data = Object.fromEntries(formData.entries());
+
+    try {
+      const response = await fetch("https://formspree.io/f/xnjyjwwr", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json"
+        },
+        body: JSON.stringify(data)
+      });
+
+      if (response.ok) {
+        toast.success("Thank you — we'll be in touch shortly.");
+        formElement.reset();
+      } else {
+        toast.error("Oops! Something went wrong. Please try again.");
+      }
+    } catch (error) {
+      toast.error("Network error. Please check your connection.");
+      console.error("Formspree submission error:", error);
+    } finally {
       setSending(false);
-      toast.success("Thank you — we'll be in touch shortly.");
-      (e.target as HTMLFormElement).reset();
-    }, 700);
+    }
   }
 
   return (
