@@ -3,12 +3,12 @@ import { Helmet } from "react-helmet-async";
 import { ArrowRight, ArrowUpRight, BookOpen, Award, Users, Sparkles, Plane, Scissors, Home as HomeIcon, FlaskConical, Church, Trophy } from "lucide-react";
 
 // Existing unchanged assets
-const students = { url: "/students.jpg" };
 const campus = { url: "/campus.jpg" };
 
 // Updated asset paths
-const building = { url: "/ourheritage.jpeg" }; // Changed to ourheritage.jpeg
-const portrait1 = { url: "/omoyeni.jpeg" };   // Changed to omoyeni.jpeg
+const heroImage = { url: "/characterschool.png" }; // Changed Hero section image path
+const building = { url: "/ourheritage.jpeg" };      // Kept ourheritage.jpeg
+const portrait1 = { url: "/omoyeni.jpeg" };         // Kept omoyeni.jpeg
 
 // Updated gallery image paths
 const life1 = "/lifeon campus1.jpeg";
@@ -42,7 +42,7 @@ export default function Home() {
       {/* HERO */}
       <section className="relative min-h-screen flex items-end overflow-hidden grain">
         <div className="absolute inset-0">
-          <img src={students.url} alt="Ambassadors College students at assembly" className="w-full h-full object-cover ken-burns" />
+          <img src={heroImage.url} alt="Ambassadors College students character culture" className="w-full h-full object-cover ken-burns" />
           <div className="absolute inset-0 bg-gradient-to-b from-primary/40 via-primary/30 to-primary/95" />
         </div>
         <div className="relative container mx-auto px-6 pb-24 pt-40 text-primary-foreground">
