@@ -1,10 +1,13 @@
 import { Helmet } from "react-helmet-async";
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
-const life1 = "/student-life-1.jpg";
-const life2 = "/student-life-2.jpg";
-const life3 = "/student-life-3.jpg";
-const banner = "/ambassadors-banner.jpg";
+
+// Updated asset paths
+const life1 = "/student-life-1.jpg"; // Left unchanged as requested
+const life2 = "/lifeon campus2.jpeg";
+const life3 = "/lifeon campus4.jpeg";
+const banner = "/lifeon campus6.jpeg";
+
 import { Church, Trophy, Scissors, Plane, Home, Users, Music, ShieldCheck, Gavel, Store, NotebookPen } from "lucide-react";
 
 const pillars = [
@@ -72,6 +75,7 @@ export default function StudentLife() {
         <meta property="og:image" content={life1} />
       </Helmet>
 
+      {/* HERO SECTION */}
       <section className="relative pt-40 pb-20 overflow-hidden">
         <div className="container mx-auto px-6">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
@@ -99,6 +103,7 @@ export default function StudentLife() {
         </div>
       </section>
 
+      {/* PILLARS SECTION */}
       <section className="container mx-auto px-6 py-24">
         <div className="grid md:grid-cols-2 gap-6">
           {pillars.map((p, i) => (
@@ -117,6 +122,7 @@ export default function StudentLife() {
         </div>
       </section>
 
+      {/* BOARDING SECTION */}
       <section className="bg-primary text-primary-foreground py-24 relative overflow-hidden">
         <div className="absolute -top-40 -right-40 w-[500px] h-[500px] rounded-full bg-[color:var(--gold)]/10 blur-3xl" />
         <div className="relative container mx-auto px-6 grid lg:grid-cols-2 gap-14 items-center">
@@ -150,13 +156,14 @@ export default function StudentLife() {
                 <li key={r} className="flex gap-3 pb-4 border-b border-primary-foreground/15">
                   <div className="w-1.5 h-1.5 rounded-full bg-[color:var(--gold)] mt-2.5 shrink-0" />
                   <span className="opacity-90">{r}</span>
-                </li>
+                </div>
               ))}
             </ul>
           </Reveal>
         </div>
       </section>
 
+      {/* TEXTBOOKS & VENTURES SECTION */}
       <section className="container mx-auto px-6 py-24 grid md:grid-cols-2 gap-6">
         <Reveal>
           <div className="bg-card border border-border rounded-2xl p-8 md:p-10 h-full hover-lift">
@@ -183,6 +190,7 @@ export default function StudentLife() {
         </Reveal>
       </section>
 
+      {/* CODE OF CONDUCT SECTION */}
       <section className="container mx-auto px-6 py-24">
         <Reveal>
           <div className="flex items-center gap-3 text-primary mb-5">
@@ -205,6 +213,7 @@ export default function StudentLife() {
         </div>
       </section>
 
+      {/* PUNISHMENT SECTION */}
       <section className="bg-primary text-primary-foreground py-24">
         <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-14">
           <Reveal>
@@ -234,13 +243,14 @@ export default function StudentLife() {
                 <li key={o} className="flex gap-3 pb-4 border-b border-primary-foreground/15">
                   <div className="w-1.5 h-1.5 rounded-full bg-[color:var(--gold)] mt-2.5 shrink-0" />
                   <span className="opacity-90">{o}</span>
-                </li>
+                </div>
               ))}
             </ul>
           </Reveal>
         </div>
       </section>
 
+      {/* PTA & OPEN DAY SECTION */}
       <section className="bg-secondary/40 py-24">
         <div className="container mx-auto px-6 grid md:grid-cols-2 gap-6">
           <Reveal>
@@ -269,6 +279,7 @@ export default function StudentLife() {
         </div>
       </section>
 
+      {/* ANTHEM VERSES SECTION */}
       <section className="container mx-auto px-6 py-24">
         <Reveal>
           <div className="text-center max-w-3xl mx-auto mb-14">
