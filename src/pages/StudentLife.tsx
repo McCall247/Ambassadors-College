@@ -1,9 +1,10 @@
 import { Helmet } from "react-helmet-async";
+
 import { Reveal } from "@/components/Reveal";
+
 import { CTABanner } from "@/components/CTABanner";
 
-// Updated asset paths
-const life1 = "/student-life-1.jpg"; // Left unchanged as requested
+const life1 = "/student-life-1.jpg";
 const life2 = "/lifeon campus2.jpeg";
 const life3 = "/lifeon campus4.jpeg";
 const banner = "/lifeon campus6.jpeg";
@@ -70,24 +71,22 @@ export default function StudentLife() {
   return (
     <>
       <Helmet>
-        <title>Student Life &mdash; Ambassadors College</title>
+        <title>Student Life — Ambassadors College</title>
         <meta name="description" content="Spiritual life, co-curricular activities, vocational training, excursions and boarding at Ambassadors College." />
         <meta property="og:image" content={life1} />
       </Helmet>
 
-      {/* HERO SECTION */}
       <section className="relative pt-40 pb-20 overflow-hidden">
         <div className="container mx-auto px-6">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
             <Reveal className="lg:col-span-6">
               <div className="text-xs tracking-[0.3em] uppercase text-primary mb-5">Student Life</div>
               <h1 className="font-display text-5xl md:text-7xl leading-[1]">
-                More than a school &mdash;<br/>
+                More than a school —<br/>
                 <em className="italic text-primary">a community.</em>
               </h1>
               <p className="mt-8 text-lg text-muted-foreground max-w-xl">
-                Faith, friendship, sport and service shape the Ambassadors student. From morning
-                assembly to evening prep, every part of the day forms character.
+                {"Faith, friendship, sport and service shape the Ambassadors student. From morning assembly to evening prep, every part of the day forms character."}
               </p>
             </Reveal>
             <Reveal delay={150} className="lg:col-span-6">
@@ -103,7 +102,6 @@ export default function StudentLife() {
         </div>
       </section>
 
-      {/* PILLARS SECTION */}
       <section className="container mx-auto px-6 py-24">
         <div className="grid md:grid-cols-2 gap-6">
           {pillars.map((p, i) => (
@@ -122,7 +120,6 @@ export default function StudentLife() {
         </div>
       </section>
 
-      {/* BOARDING SECTION */}
       <section className="bg-primary text-primary-foreground py-24 relative overflow-hidden">
         <div className="absolute -top-40 -right-40 w-[500px] h-[500px] rounded-full bg-[color:var(--gold)]/10 blur-3xl" />
         <div className="relative container mx-auto px-6 grid lg:grid-cols-2 gap-14 items-center">
@@ -135,10 +132,7 @@ export default function StudentLife() {
               A second home, clean and conducive.
             </h2>
             <p className="mt-6 opacity-85 leading-relaxed">
-              Separate hostels for male and female students, supervised by a full-time matron and
-              house master. Charges are moderate; meals and welfare are taken seriously. Each boarder
-              comes with a 2&frac12; ft foam mattress, two pairs of pink bedsheets, toiletries, bathroom
-              slippers, and a set of cutlery, plate, cup and food flask.
+              {"Separate hostels for male and female students, supervised by a full-time matron and house master. Charges are moderate; meals and welfare are taken seriously. Each boarder comes with a 2½ ft foam mattress, two pairs of pink bedsheets, toiletries, bathroom slippers, and a set of cutlery, plate, cup and food flask."}
             </p>
           </Reveal>
           <Reveal delay={120}>
@@ -156,24 +150,20 @@ export default function StudentLife() {
                 <li key={r} className="flex gap-3 pb-4 border-b border-primary-foreground/15">
                   <div className="w-1.5 h-1.5 rounded-full bg-[color:var(--gold)] mt-2.5 shrink-0" />
                   <span className="opacity-90">{r}</span>
-                </div>
+                </li>
               ))}
             </ul>
           </Reveal>
         </div>
       </section>
 
-      {/* TEXTBOOKS & VENTURES SECTION */}
       <section className="container mx-auto px-6 py-24 grid md:grid-cols-2 gap-6">
         <Reveal>
           <div className="bg-card border border-border rounded-2xl p-8 md:p-10 h-full hover-lift">
             <NotebookPen className="h-6 w-6 text-primary mb-5" />
-            <h3 className="font-display text-2xl mb-3">Notebooks &amp; textbooks</h3>
+            <h3 className="font-display text-2xl mb-3">Notebooks & textbooks</h3>
             <p className="text-foreground/80 leading-relaxed">
-              The school has its own customised notebooks &mdash; all students must buy theirs from
-              school, including books used for tests. Textbook lists are issued by the Secretary;
-              students without the necessary books and materials are sent home until they are
-              purchased.
+              {"The school has its own customised notebooks — all students must buy theirs from school, including books used for tests. Textbook lists are issued by the Secretary; students without the necessary books and materials are sent home until they are purchased."}
             </p>
           </div>
         </Reveal>
@@ -182,15 +172,12 @@ export default function StudentLife() {
             <Store className="h-6 w-6 text-primary mb-5" />
             <h3 className="font-display text-2xl mb-3">School ventures</h3>
             <p className="text-foreground/80 leading-relaxed">
-              Our in-house venture stocks the materials students need &mdash; school uniform, customised
-              notebooks, textbooks and cortina sandals &mdash; so families can complete preparation in
-              one place, at school-approved standards.
+              {"Our in-house venture stocks the materials students need — school uniform, customised notebooks, textbooks and cortina sandals — so families can complete preparation in one place, at school-approved standards."}
             </p>
           </div>
         </Reveal>
       </section>
 
-      {/* CODE OF CONDUCT SECTION */}
       <section className="container mx-auto px-6 py-24">
         <Reveal>
           <div className="flex items-center gap-3 text-primary mb-5">
@@ -213,7 +200,6 @@ export default function StudentLife() {
         </div>
       </section>
 
-      {/* PUNISHMENT SECTION */}
       <section className="bg-primary text-primary-foreground py-24">
         <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-14">
           <Reveal>
@@ -225,16 +211,10 @@ export default function StudentLife() {
               Standards held, with fairness.
             </h2>
             <p className="mt-6 opacity-85 leading-relaxed">
-              Prefects may issue light punishments to latecomers and noisemakers &mdash; watering flowers,
-              picking litter, cleaning classrooms, cutting grass. Serious offences, however, can lead
-              to suspension or expulsion from the college.
+              {"Prefects may issue light punishments to latecomers and noisemakers — watering flowers, picking litter, cleaning classrooms, cutting grass. Serious offences, however, can lead to suspension or expulsion from the college."}
             </p>
             <p className="mt-5 opacity-85 leading-relaxed">
-              The school does not encourage students to receive visitors during lessons. All
-              visitors are requested to report at the Principal&rsquo;s office at the first instance.
-              The visiting day for boarders is the second Saturday of every month between
-              10:00 a.m. and 4:00 p.m. &mdash; only parents/guardians recognized by the school may
-              visit students during this period.
+              {"The school does not encourage students to receive visitors during lessons. All visitors are requested to report at the Principal's office at the first instance. The visiting day for boarders is the second Saturday of every month between 10:00 a.m. and 4:00 p.m. — only parents/guardians recognized by the school may visit students during this period."}
             </p>
           </Reveal>
           <Reveal delay={120}>
@@ -243,25 +223,21 @@ export default function StudentLife() {
                 <li key={o} className="flex gap-3 pb-4 border-b border-primary-foreground/15">
                   <div className="w-1.5 h-1.5 rounded-full bg-[color:var(--gold)] mt-2.5 shrink-0" />
                   <span className="opacity-90">{o}</span>
-                </div>
+                </li>
               ))}
             </ul>
           </Reveal>
         </div>
       </section>
 
-      {/* PTA & OPEN DAY SECTION */}
       <section className="bg-secondary/40 py-24">
         <div className="container mx-auto px-6 grid md:grid-cols-2 gap-6">
           <Reveal>
             <div className="bg-card border border-border rounded-2xl p-8 md:p-10 h-full">
               <Users className="h-6 w-6 text-primary mb-5" />
-              <h3 className="font-display text-2xl mb-3">Parent&ndash;Teacher Association</h3>
+              <h3 className="font-display text-2xl mb-3">Parent–Teacher Association</h3>
               <p className="text-foreground/80 leading-relaxed">
-                Recognized nationwide by the Federal Ministry of Education, the PTA is a forum for
-                parents to dialogue with teachers and the management. A parent chairman and a
-                staff secretary lead the body, with elected representatives on the school&rsquo;s
-                Governing Board. All parents are expected to attend.
+                {"Recognized nationwide by the Federal Ministry of Education, the PTA is a forum for parents to dialogue with teachers and the management. A parent chairman and a staff secretary lead the body, with elected representatives on the school's Governing Board. All parents are expected to attend."}
               </p>
             </div>
           </Reveal>
@@ -270,16 +246,13 @@ export default function StudentLife() {
               <Music className="h-6 w-6 text-primary mb-5" />
               <h3 className="font-display text-2xl mb-3">Open Day</h3>
               <p className="text-foreground/80 leading-relaxed">
-                Once a term, at mid-term, parents are invited to interact with teachers and the
-                Principal on their children&rsquo;s academic and moral progress. The mid-term report
-                sheet is given to parents in person &mdash; attendance is mandatory.
+                {"Once a term, at mid-term, parents are invited to interact with teachers and the Principal on their children's academic and moral progress. The mid-term report sheet is given to parents in person — attendance is mandatory."}
               </p>
             </div>
           </Reveal>
         </div>
       </section>
 
-      {/* ANTHEM VERSES SECTION */}
       <section className="container mx-auto px-6 py-24">
         <Reveal>
           <div className="text-center max-w-3xl mx-auto mb-14">
@@ -289,36 +262,10 @@ export default function StudentLife() {
         </Reveal>
         <div className="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
           {[
-            `Ambassadors the noble school, Ambassadors the precious school,
-School founded upon the Solid Rock,
-Jesus Christ is our Corner Stone,
-We keep the torch of knowledge,
-Fueled by the power of Almighty God,
-Forward ever backward never in Jesus name,
-Up Ambassadors.`,
-            `In diligence we press forward,
-To get the knowledge that sets one free,
-For knowledge that emancipates,
-We are bound to succeed in life,
-The crown of success we shall wear,
-As good ambassadors to the whole world,
-Forward ever backward never in Jesus name,
-Up Ambassadors.`,
-            `Ambassadors the noble school, Ambassadors the precious school,
-May you continue to prosper,
-And see your children flourishing,
-Blessed be the virtue you stand for,
-"Pursuit of excellence", our motto
-Forward ever backward never in Jesus name,
-Up Ambassadors.`,
-            `Oh Lord God bless our noble school,
-To excel in our goals in life,
-Endures us with knowledge and wisdom,
-The Trinity, guides our feet right,
-We cherish virtue you stand for,
-As good ambassadors to the whole world,
-Forward ever backward never in Jesus name,
-Up Ambassadors.`,
+            `Ambassadors the noble school, Ambassadors the precious school,\nSchool founded upon the Solid Rock,\nJesus Christ is our Corner Stone,\nWe keep the torch of knowledge,\nFueled by the power of Almighty God,\nForward ever backward never in Jesus name,\nUp Ambassadors.`,
+            `In diligence we press forward,\nTo get the knowledge that sets one free,\nFor knowledge that emancipates,\nWe are bound to succeed in life,\nThe crown of success we shall wear,\nAs good ambassadors to the whole world,\nForward ever backward never in Jesus name,\nUp Ambassadors.`,
+            `Ambassadors the noble school, Ambassadors the precious school,\nMay you continue to prosper,\nAnd see your children flourishing,\nBlessed be the virtue you stand for,\n"Pursuit of excellence", our motto\nForward ever backward never in Jesus name,\nUp Ambassadors.`,
+            `Oh Lord God bless our noble school,\nTo excel in our goals in life,\nEndures us with knowledge and wisdom,\nThe Trinity, guides our feet right,\nWe cherish virtue you stand for,\nAs good ambassadors to the whole world,\nForward ever backward never in Jesus name,\nUp Ambassadors.`,
           ].map((verse, i) => (
             <Reveal key={i} delay={i * 100}>
               <div className="bg-card border border-border rounded-3xl p-8 md:p-10 h-full shadow-soft hover-lift">
