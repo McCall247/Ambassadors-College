@@ -16,7 +16,8 @@ export default function Contact() {
     const data = Object.fromEntries(formData.entries());
 
     try {
-      const response = await fetch("https://formspree.io/f/xnjyjwwr", {
+      // JUST PASTE YOUR NEW 8-CHARACTER FORM HASH RIGHT HERE
+      const response = await fetch("https://formspree.io/f/YOUR_NEW_8_CHARACTER_ID", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -26,7 +27,7 @@ export default function Contact() {
       });
 
       if (response.ok) {
-        toast.success("Thank you — we'll be in touch shortly.");
+        toast.success("Thank you &mdash; we&rsquo;ll be in touch shortly.");
         formElement.reset();
       } else {
         toast.error("Oops! Something went wrong. Please try again.");
@@ -42,7 +43,7 @@ export default function Contact() {
   return (
     <>
       <Helmet>
-        <title>Contact — Ambassadors College</title>
+        <title>Contact &mdash; Ambassadors College</title>
         <meta name="description" content="Visit, call or write to Ambassadors College, Ile-Ife. Admissions enquiries welcome." />
       </Helmet>
 
@@ -51,10 +52,10 @@ export default function Contact() {
           <Reveal>
             <div className="text-xs tracking-[0.3em] uppercase text-primary mb-5">Contact</div>
             <h1 className="font-display text-5xl md:text-7xl max-w-3xl leading-[1]">
-              We'd love to hear from you.
+              We&rsquo;d love to hear from you.
             </h1>
             <p className="mt-6 max-w-xl text-muted-foreground text-lg">
-              For admissions, partnerships or general enquiries — reach out and a member of our team
+              For admissions, partnerships or general enquiries &mdash; reach out and a member of our team
               will respond within one working day.
             </p>
           </Reveal>
@@ -67,8 +68,8 @@ export default function Contact() {
             {[
               { icon: MapPin, t: "Visit", d: "Ambassadors College, Ile-Ife, Osun State, Nigeria" },
               { icon: Phone, t: "Call", d: "+234 (0) 705 262 1054" },
-              { icon: Mail, t: "Email", d: "ambassadorsschoolsife.com" },
-              { icon: Clock, t: "Office hours", d: "Mon – Fri · 7:30am – 4:00pm" },
+              { icon: Mail, t: "Email", d: "info@ambassadorsschoolife.com" },
+              { icon: Clock, t: "Office hours", d: "Mon &ndash; Fri &middot; 7:30am &ndash; 4:00pm" },
             ].map((c) => (
               <div key={c.t} className="flex gap-4">
                 <div className="w-11 h-11 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0">
