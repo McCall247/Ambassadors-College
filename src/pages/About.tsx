@@ -1,22 +1,31 @@
 import { Helmet } from "react-helmet-async";
-const campus = { url: "/campus.jpg" };
-const heritage = { url: "/heritage.jpg" };
-const portrait1 = { url: "/portrait-1.jpg" };
-const dr_orioke = { url: "/pst.dr.orioke.jpg" }; // Explicit new image variable
-const portrait3 = { url: "/portrait-3.jpg" };
-const mrs_orioke = { url: "/portrait-2.jpg" }; // Keeps portrait-2 dedicated to Mrs. Dunni Orioke
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 import { Quote } from "lucide-react";
 
+// Section level image path updates
+const campus = { url: "/acibuilding.png" };           // Changed for 'About the college'
+const heritage = { url: "/characterschool.png" };     // Changed for 'Character of the school'
+
+// Custom dedicated proprietor image assets
+const dr_orioke = { url: "/pst.dr.orioke.jpg" };
+const prof_afolabi = { url: "/professorafolabi.jpeg" };
+const mrs_afolabi = { url: "/mrs.Afolabi.jpeg" };
+const pst_mrs_orioke = { url: "/pst. mrs.orioke.png" };
+const fallback_logo = { url: "/logo.png" };            // Fallback for unnamed founders
+
+// Custom dedicated leadership image assets
+const principal_img = { url: "/omoyeni.jpeg" };        // Keeps your matching index from homepage
+const vice_principal_img = { url: "/viceprincipal.png" }; // Changed for Vice Principal
+
 // Explicit sequential mapping matching the proprietors array order
 const portraits = [
-  portrait1.url,  // 1. Pastor (Prof.) Akin Agboola
-  dr_orioke.url,  // 2. Pastor (Dr.) Odun Orioke
-  portrait3.url,  // 3. Rev. (Prof.) E.R.I. Afolabi
-  portrait1.url,  // 4. Mrs. I. O. Agboola
-  mrs_orioke.url, // 5. Pastor (Mrs.) Dunni Orioke
-  portrait3.url   // 6. Prof. (Mrs.) M. O. Afolabi
+  fallback_logo.url,    // 1. Pastor (Prof.) Akin Agboola (Fallback)
+  dr_orioke.url,        // 2. Pastor (Dr.) Odun Orioke
+  prof_afolabi.url,     // 3. Rev. (Prof.) E.R.I. Afolabi
+  fallback_logo.url,    // 4. Mrs. I. O. Agboola (Fallback)
+  pst_mrs_orioke.url,   // 5. Pastor (Mrs.) Dunni Orioke
+  mrs_afolabi.url       // 6. Prof. (Mrs.) M. O. Afolabi
 ];
 
 const proprietors = [
@@ -38,6 +47,7 @@ export default function About() {
         <meta property="og:image" content={campus.url} />
       </Helmet>
 
+      {/* ABOUT THE COLLEGE HEADLINE */}
       <section className="relative pt-40 pb-20 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-secondary/60 to-background" />
         <div className="relative container mx-auto px-6">
@@ -52,12 +62,14 @@ export default function About() {
         </div>
       </section>
 
+      {/* MAIN CAMPUS IMAGE */}
       <section className="container mx-auto px-6 pb-20">
         <Reveal>
-          <img src={campus.url} alt="Ambassadors College campus" className="w-full rounded-2xl shadow-elegant" />
+          <img src={campus.url} alt="Ambassadors College building layout" className="w-full rounded-2xl shadow-elegant" />
         </Reveal>
       </section>
 
+      {/* HISTORY SECTION */}
       <section className="container mx-auto px-6 pb-24 grid md:grid-cols-3 gap-12">
         <Reveal>
           <h2 className="font-display text-3xl md:text-4xl text-primary">Our history</h2>
@@ -84,6 +96,7 @@ export default function About() {
         </Reveal>
       </section>
 
+      {/* VISION & MISSION BLOCKS */}
       <section className="bg-secondary/40 py-24">
         <div className="container mx-auto px-6 grid md:grid-cols-3 gap-8">
           {[
@@ -101,6 +114,7 @@ export default function About() {
         </div>
       </section>
 
+      {/* MOTTO CATCHPHRASE */}
       <section className="container mx-auto px-6 py-24">
         <Reveal>
           <div className="relative max-w-4xl mx-auto text-center">
@@ -113,6 +127,7 @@ export default function About() {
         </Reveal>
       </section>
 
+      {/* PROPRIETORS GRID */}
       <section className="bg-primary text-primary-foreground py-24">
         <div className="container mx-auto px-6 grid md:grid-cols-3 gap-12">
           <Reveal>
@@ -142,6 +157,7 @@ export default function About() {
         </div>
       </section>
 
+      {/* LEADERSHIP MANAGEMENT TEAM */}
       <section className="container mx-auto px-6 py-24">
         <Reveal>
           <div className="eyebrow mb-5">Leadership</div>
@@ -150,13 +166,13 @@ export default function About() {
         </Reveal>
         <div className="mt-14 grid md:grid-cols-3 gap-6">
           {[
-            { name: "Mr. S. O. Omoyeni", role: "Principal", img: portrait1.url },
-            { name: "Mr. Adebodun B.O.", role: "Vice Principal", img: portrait3.url },
+            { name: "Mr. S. O. Omoyeni", role: "Principal", img: principal_img.url },
+            { name: "Mr. Adebodun B.O.", role: "Vice Principal", img: vice_principal_img.url },
           ].map((l, i) => (
             <Reveal key={l.name} delay={i * 100}>
               <div className="group bg-card border border-border rounded-2xl overflow-hidden hover-lift h-full">
                 <div className="img-zoom aspect-[4/5] bg-secondary/40">
-                  <img src={l.img} alt={`${l.name} — ${l.role} portrait placeholder`} className="w-full h-full object-cover" />
+                  <img src={l.img} alt={`${l.name} — ${l.role} portrait`} className="w-full h-full object-cover" />
                 </div>
                 <div className="p-6">
                   <div className="text-[10px] tracking-[0.3em] uppercase text-primary mb-2">{l.role}</div>
@@ -169,6 +185,7 @@ export default function About() {
         </div>
       </section>
 
+      {/* CHARACTER OF THE SCHOOL SECTION */}
       <section className="bg-secondary/40 py-24">
         <div className="container mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">
           <Reveal className="lg:col-span-7">
@@ -194,7 +211,7 @@ export default function About() {
           <Reveal delay={150} className="lg:col-span-5">
             <div className="relative">
               <div className="img-zoom rounded-3xl overflow-hidden aspect-[4/5] shadow-elegant">
-                <img src={heritage.url} alt="Ambassadors College community" className="w-full h-full object-cover" />
+                <img src={heritage.url} alt="Ambassadors College student character culture" className="w-full h-full object-cover" />
               </div>
               <div className="absolute -bottom-6 -left-6 hidden md:block bg-[color:var(--gold)] text-primary rounded-2xl px-6 py-4 max-w-[220px] shadow-elegant">
                 <div className="font-display text-2xl leading-tight">For every child.</div>
