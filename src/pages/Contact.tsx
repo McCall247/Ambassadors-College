@@ -16,8 +16,8 @@ export default function Contact() {
     const data = Object.fromEntries(formData.entries());
 
     try {
-      // JUST PASTE YOUR NEW 8-CHARACTER FORM HASH RIGHT HERE
-      const response = await fetch("https://formspree.io/f/YOUR_NEW_8_CHARACTER_ID", {
+      // Updated with your active Formspree Form ID: xnjybkvk
+      const response = await fetch("https://formspree.io/f/xnjybkvk", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
