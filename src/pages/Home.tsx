@@ -1,14 +1,21 @@
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowRight, ArrowUpRight, BookOpen, Award, Users, Sparkles, Plane, Scissors, Home as HomeIcon, FlaskConical, Church, Trophy } from "lucide-react";
+
+// Existing unchanged assets
 const students = { url: "/students.jpg" };
 const campus = { url: "/campus.jpg" };
-const building = { url: "/building.jpg" };
-const banner = "/ambassadors-banner.jpg";
-const life1 = "/student-life-1.jpg";
-const life2 = "/student-life-2.jpg";
-const life3 = "/student-life-3.jpg";
-const portrait1 = { url: "/portrait-1.jpg" };
+
+// Updated asset paths
+const building = { url: "/ourheritage.jpeg" }; // Changed to ourheritage.jpeg
+const portrait1 = { url: "/omoyeni.jpeg" };   // Changed to omoyeni.jpeg
+
+// Updated gallery image paths
+const life1 = "/lifeon campus1.jpeg";
+const life2 = "/lifeon campus2.jpeg";
+const life3 = "/lifeon campus3.jpeg";
+const life4 = "/lifeon campus4.jpeg";
+
 import { Reveal } from "@/components/Reveal";
 import { CTABanner } from "@/components/CTABanner";
 
@@ -145,19 +152,19 @@ export default function Home() {
 
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { icon: BookOpen, t: "Academic rigour", d: "A challenging curriculum across the sciences, arts and commercial subjects, anchored by a culture of inquiry and continuous assessment." },
-              { icon: Award, t: "Character & conduct", d: "Christian values of love, faith, fairness, honesty and holiness — woven through every part of school life and every student's day." },
-              { icon: Users, t: "Community", d: "A co-educational family of students, parents and teachers committed to one another, to the school motto and to the world beyond our gates." },
+              { icon: BookOpen, pT: "Academic rigour", pD: "A challenging curriculum across the sciences, arts and commercial subjects, anchored by a culture of inquiry and continuous assessment." },
+              { icon: Award, pT: "Character & conduct", pD: "Christian values of love, faith, fairness, honesty and holiness — woven through every part of school life and every student's day." },
+              { icon: Users, pT: "Community", pD: "A co-educational family of students, parents and teachers committed to one another, to the school motto and to the world beyond our gates." },
             ].map((p, i) => (
-              <Reveal key={p.t} delay={i * 120}>
+              <Reveal key={p.pT} delay={i * 120}>
                 <div className="group relative h-full bg-card border border-border rounded-2xl p-8 hover-lift overflow-hidden">
                   <div className="absolute -top-20 -right-20 w-40 h-40 rounded-full bg-primary/5 group-hover:bg-primary/10 transition-colors" />
                   <div className="relative">
                     <div className="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
                       <p.icon className="h-5 w-5" />
                     </div>
-                    <h3 className="font-display text-2xl mb-3">{p.t}</h3>
-                    <p className="text-muted-foreground leading-relaxed">{p.d}</p>
+                    <h3 className="font-display text-2xl mb-3">{p.pT}</h3>
+                    <p className="text-muted-foreground leading-relaxed">{p.pD}</p>
                   </div>
                 </div>
               </Reveal>
@@ -253,10 +260,10 @@ export default function Home() {
         </Reveal>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-5">
           {[
-            { src: banner, alt: "Ambassadors College students" },
-            { src: life1, alt: "Students engaged in learning" },
-            { src: life2, alt: "Campus life" },
-            { src: life3, alt: "Students at activities" },
+            { src: life1, alt: "Life on campus image 1" },
+            { src: life2, alt: "Life on campus image 2" },
+            { src: life3, alt: "Life on campus image 3" },
+            { src: life4, alt: "Life on campus image 4" },
           ].map((g, i) => (
             <Reveal key={i} delay={i * 100} className="col-span-1">
               <div className="img-zoom rounded-2xl overflow-hidden h-[280px] md:h-[360px]">
