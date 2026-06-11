@@ -7,7 +7,7 @@ const campus = { url: "/campus.jpg" };
 
 // Updated asset paths
 const heroImage = { url: "/characterschool.png" }; // Changed Hero section image path
-const building = { url: "/ourheritage.jpeg" };      // Kept ourheritage.jpeg
+const building = { url: "/lifeon campus4.jpeg" };      // Kept ourheritage.jpeg
 const portrait1 = { url: "/omoyeni.jpeg" };         // Kept omoyeni.jpeg
 
 // Updated gallery image paths
