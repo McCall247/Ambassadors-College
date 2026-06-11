@@ -1,7 +1,3 @@
-const students = { url: "/students.jpg" };
-const campus = { url: "/campus.jpg" };
-const building = { url: "/building.jpg" };
-
 export type Post = {
   slug: string;
   title: string;
@@ -25,7 +21,7 @@ export const posts: Post[] = [
     tag: "Student Life",
     author: "Mrs. A. Adewale",
     authorRole: "Sports Mistress",
-    image: students.url,
+    image: "/interhouse.jpeg",
     body: [
       "The cool harmattan morning could not dim the energy on the field. From the first whistle of the 100m heats to the closing relay, our four houses — Red, Blue, Green and Yellow — turned the campus into a vibrant arena of skill, sweat and joy.",
       "Inter-House Sports is more than competition. It is one of the clearest expressions of community life at Ambassadors. Senior students mentor juniors through warm-ups; parents and old students return to cheer; and class teachers double as coaches, reminding everyone that excellence is a habit, not an event.",
@@ -42,7 +38,7 @@ export const posts: Post[] = [
     tag: "Academics",
     author: "Vice Principal (Academics)",
     authorRole: "Academic Office",
-    image: campus.url,
+    image: "/prize.jpeg",
     body: [
       "Speech and Prize-Giving Day is the academic high point of our calendar — the moment when months of quiet study are publicly honoured. This year, awards crossed every subject area and every year group, from JSS1 newcomers to outgoing SSS3 scholars.",
       "Our guest of honour reminded the audience that prizes are signposts, not destinations. The greater work begins when the applause fades and the books reopen the next morning.",
@@ -58,7 +54,7 @@ export const posts: Post[] = [
     tag: "Admissions",
     author: "Admissions Office",
     authorRole: "Bursar's Office",
-    image: building.url,
+    image: "/assessment1.jpeg",
     body: [
       "Candidates write a single, supervised written assessment in English, Mathematics and general aptitude. Scripts are marked immediately, and results are released the same day — a clear answer for every family who walks in.",
       "On the day, candidates should arrive by 8:30 a.m. with two HB pencils, a clean eraser, a blue or black pen, and a bottle of water. Parents are welcome to wait in the reception lounge.",
@@ -74,7 +70,7 @@ export const posts: Post[] = [
     tag: "Inside the school",
     author: "Mr. T. Olarewaju",
     authorRole: "Academic Coordinator",
-    image: campus.url,
+    image: "/sch.png",
     body: [
       "Every Ambassador writes in the same customised notebooks — branded with the school crest and ruled to a consistent margin. This small detail produces a surprisingly big effect: a shared standard of presentation across the entire school.",
       "Notebooks are sold through the school venture, alongside textbooks, uniforms and cortina sandals. Families can therefore prepare for resumption in one place, with confidence that every item meets our standard.",
@@ -89,7 +85,7 @@ export const posts: Post[] = [
     tag: "Community",
     author: "PTA Secretariat",
     authorRole: "Parent-Teacher Association",
-    image: building.url,
+    image: "/acibuilding.png",
     body: [
       "The mid-term Open Day is one of the most honest conversations on our calendar. Parents collect mid-term reports in person, sit with form teachers, and walk through every grade with a teacher who knows the child by name.",
       "This term's conversations centred on reading habits at home, screen time and the importance of regular sleep — small disciplines that quietly shape academic results.",
