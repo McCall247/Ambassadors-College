@@ -16,7 +16,6 @@ export default function Contact() {
     const data = Object.fromEntries(formData.entries());
 
     try {
-      // Updated with your active Formspree Form ID: xnjybkvk
       const response = await fetch("https://formspree.io/f/xnjybkvk", {
         method: "POST",
         headers: {
@@ -27,7 +26,8 @@ export default function Contact() {
       });
 
       if (response.ok) {
-        toast.success("Thank you &mdash; we&rsquo;ll be in touch shortly.");
+        // Fixed: Using clean plain text so it doesn't print literal HTML entities
+        toast.success("Thank you — we'll be in touch shortly.");
         formElement.reset();
       } else {
         toast.error("Oops! Something went wrong. Please try again.");
