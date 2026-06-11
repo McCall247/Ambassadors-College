@@ -308,7 +308,7 @@ Up Ambassadors.`,
 May you continue to prosper,
 And see your children flourishing,
 Blessed be the virtue you stand for,
-"Pursuit of excellence", our motto
+\"Pursuit of excellence\", our motto
 Forward ever backward never in Jesus name,
 Up Ambassadors.`,
             `Oh Lord God bless our noble school,
