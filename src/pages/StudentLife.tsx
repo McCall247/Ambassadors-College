@@ -70,7 +70,7 @@ export default function StudentLife() {
   return (
     <>
       <Helmet>
-        <title>Student Life — Ambassadors College</title>
+        <title>Student Life &mdash; Ambassadors College</title>
         <meta name="description" content="Spiritual life, co-curricular activities, vocational training, excursions and boarding at Ambassadors College." />
         <meta property="og:image" content={life1} />
       </Helmet>
@@ -82,11 +82,12 @@ export default function StudentLife() {
             <Reveal className="lg:col-span-6">
               <div className="text-xs tracking-[0.3em] uppercase text-primary mb-5">Student Life</div>
               <h1 className="font-display text-5xl md:text-7xl leading-[1]">
-                More than a school —<br/>
+                More than a school &mdash;<br/>
                 <em className="italic text-primary">a community.</em>
               </h1>
               <p className="mt-8 text-lg text-muted-foreground max-w-xl">
-                {"Faith, friendship, sport and service shape the Ambassadors student. From morning assembly to evening prep, every part of the day forms character."}
+                Faith, friendship, sport and service shape the Ambassadors student. From morning
+                assembly to evening prep, every part of the day forms character.
               </p>
             </Reveal>
             <Reveal delay={150} className="lg:col-span-6">
@@ -134,7 +135,10 @@ export default function StudentLife() {
               A second home, clean and conducive.
             </h2>
             <p className="mt-6 opacity-85 leading-relaxed">
-              {"Separate hostels for male and female students, supervised by a full-time matron and house master. Charges are moderate; meals and welfare are taken seriously. Each boarder comes with a 2½ ft foam mattress, two pairs of pink bedsheets, toiletries, bathroom slippers, and a set of cutlery, plate, cup and food flask."}
+              Separate hostels for male and female students, supervised by a full-time matron and
+              house master. Charges are moderate; meals and welfare are taken seriously. Each boarder
+              comes with a 2&frac12; ft foam mattress, two pairs of pink bedsheets, toiletries, bathroom
+              slippers, and a set of cutlery, plate, cup and food flask.
             </p>
           </Reveal>
           <Reveal delay={120}>
@@ -164,9 +168,12 @@ export default function StudentLife() {
         <Reveal>
           <div className="bg-card border border-border rounded-2xl p-8 md:p-10 h-full hover-lift">
             <NotebookPen className="h-6 w-6 text-primary mb-5" />
-            <h3 className="font-display text-2xl mb-3">Notebooks & textbooks</h3>
+            <h3 className="font-display text-2xl mb-3">Notebooks &amp; textbooks</h3>
             <p className="text-foreground/80 leading-relaxed">
-              {"The school has its own customised notebooks — all students must buy theirs from school, including books used for tests. Textbook lists are issued by the Secretary; students without the necessary books and materials are sent home until they are purchased."}
+              The school has its own customised notebooks &mdash; all students must buy theirs from
+              school, including books used for tests. Textbook lists are issued by the Secretary;
+              students without the necessary books and materials are sent home until they are
+              purchased.
             </p>
           </div>
         </Reveal>
@@ -175,7 +182,9 @@ export default function StudentLife() {
             <Store className="h-6 w-6 text-primary mb-5" />
             <h3 className="font-display text-2xl mb-3">School ventures</h3>
             <p className="text-foreground/80 leading-relaxed">
-              {"Our in-house venture stocks the materials students need — school uniform, customised notebooks, textbooks and cortina sandals — so families can complete preparation in one place, at school-approved standards."}
+              Our in-house venture stocks the materials students need &mdash; school uniform, customised
+              notebooks, textbooks and cortina sandals &mdash; so families can complete preparation in
+              one place, at school-approved standards.
             </p>
           </div>
         </Reveal>
@@ -216,10 +225,16 @@ export default function StudentLife() {
               Standards held, with fairness.
             </h2>
             <p className="mt-6 opacity-85 leading-relaxed">
-              {"Prefects may issue light punishments to latecomers and noisemakers — watering flowers, picking litter, cleaning classrooms, cutting grass. Serious offences, however, can lead to suspension or expulsion from the college."}
+              Prefects may issue light punishments to latecomers and noisemakers &mdash; watering flowers,
+              picking litter, cleaning classrooms, cutting grass. Serious offences, however, can lead
+              to suspension or expulsion from the college.
             </p>
             <p className="mt-5 opacity-85 leading-relaxed">
-              {"The school does not encourage students to receive visitors during lessons. All visitors are requested to report at the Principal's office at the first instance. The visiting day for boarders is the second Saturday of every month between 10:00 a.m. and 4:00 p.m. — only parents/guardians recognized by the school may visit students during this period."}
+              The school does not encourage students to receive visitors during lessons. All
+              visitors are requested to report at the Principal&rsquo;s office at the first instance.
+              The visiting day for boarders is the second Saturday of every month between
+              10:00 a.m. and 4:00 p.m. &mdash; only parents/guardians recognized by the school may
+              visit students during this period.
             </p>
           </Reveal>
           <Reveal delay={120}>
@@ -241,9 +256,12 @@ export default function StudentLife() {
           <Reveal>
             <div className="bg-card border border-border rounded-2xl p-8 md:p-10 h-full">
               <Users className="h-6 w-6 text-primary mb-5" />
-              <h3 className="font-display text-2xl mb-3">Parent–Teacher Association</h3>
+              <h3 className="font-display text-2xl mb-3">Parent&ndash;Teacher Association</h3>
               <p className="text-foreground/80 leading-relaxed">
-                {"Recognized nationwide by the Federal Ministry of Education, the PTA is a forum for parents to dialogue with teachers and the management. A parent chairman and a staff secretary lead the body, with elected representatives on the school's Governing Board. All parents are expected to attend."}
+                Recognized nationwide by the Federal Ministry of Education, the PTA is a forum for
+                parents to dialogue with teachers and the management. A parent chairman and a
+                staff secretary lead the body, with elected representatives on the school&rsquo;s
+                Governing Board. All parents are expected to attend.
               </p>
             </div>
           </Reveal>
@@ -252,7 +270,9 @@ export default function StudentLife() {
               <Music className="h-6 w-6 text-primary mb-5" />
               <h3 className="font-display text-2xl mb-3">Open Day</h3>
               <p className="text-foreground/80 leading-relaxed">
-                {"Once a term, at mid-term, parents are invited to interact with teachers and the Principal on their children's academic and moral progress. The mid-term report sheet is given to parents in person — attendance is mandatory."}
+                Once a term, at mid-term, parents are invited to interact with teachers and the
+                Principal on their children&rsquo;s academic and moral progress. The mid-term report
+                sheet is given to parents in person &mdash; attendance is mandatory.
               </p>
             </div>
           </Reveal>
