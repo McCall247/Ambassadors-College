@@ -69,7 +69,7 @@ export default function Contact() {
               { icon: MapPin, t: "Visit", d: "Ambassadors College, Ile-Ife, Osun State, Nigeria" },
               { icon: Phone, t: "Call", d: "+234 (0) 705 262 1054" },
               { icon: Mail, t: "Email", d: "info@ambassadorsschoolife.com" },
-              { icon: Clock, t: "Office hours", d: "Mon to Fri; 7:30am to 4:00pm" },
+              { icon: Clock, t: "Office hours", d: "Monday to Friday; 7:30am to 4:00pm" },
             ].map((c) => (
               <div key={c.t} className="flex gap-4">
                 <div className="w-11 h-11 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0">
