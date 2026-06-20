@@ -12,18 +12,19 @@ const dr_orioke = { url: "/pst.dr.orioke.jpg" };
 const prof_afolabi = { url: "/professorafolabi.jpeg" };
 const mrs_afolabi = { url: "/mrs.Afolabi.jpeg" };
 const pst_mrs_orioke = { url: "/pst. mrs.orioke.png" };
-const fallback_logo = { url: "/logo.png" };            // Fallback for unnamed founders
+const mr_agboola = { url: "/mragboola.jpeg" };        // Added your new image
+const mrs_agboola = { url: "/missagboola.jpeg" };    // Added your new image
 
 // Custom dedicated leadership image assets
 const principal_img = { url: "/omoyeni.jpeg" };        // Keeps your matching index from homepage
 const vice_principal_img = { url: "/viceprincipal.png" }; // Changed for Vice Principal
 
-// Explicit sequential mapping matching the proprietors array order
+// Explicit sequential mapping matching the proprietors array order (Still exactly 6 items)
 const portraits = [
-  fallback_logo.url,    // 1. Pastor (Prof.) Akin Agboola (Fallback)
+  mr_agboola.url,       // 1. Replaced fallback_logo with Mr. Agboola
   dr_orioke.url,        // 2. Pastor (Dr.) Odun Orioke
   prof_afolabi.url,     // 3. Rev. (Prof.) E.R.I. Afolabi
-  fallback_logo.url,    // 4. Mrs. I. O. Agboola (Fallback)
+  mrs_agboola.url,      // 4. Replaced fallback_logo with Mrs. Agboola
   pst_mrs_orioke.url,   // 5. Pastor (Mrs.) Dunni Orioke
   mrs_afolabi.url       // 6. Prof. (Mrs.) M. O. Afolabi
 ];
@@ -137,7 +138,7 @@ export default function About() {
           <Reveal delay={120} className="md:col-span-2">
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {proprietors.map((p, i) => (
-                <div key={p} className="group lift-on-hover">
+                <div key={`${p}-${i}`} className="group lift-on-hover">
                   <div className="img-zoom relative aspect-[4/5] rounded-2xl overflow-hidden bg-primary-foreground/10 border border-primary-foreground/15">
                     <img
                       src={portraits[i]}
