@@ -4,7 +4,7 @@ import { CTABanner } from "@/components/CTABanner";
 import { Quote } from "lucide-react";
 
 // Section level image path updates
-const campus = { url: "/acibuilding.png" };           // Changed for 'About the college'
+const campus = { url: "/acibuilding.png" };       // Changed for 'About the college'
 const heritage = { url: "/characterschool.png" };     // Changed for 'Character of the school'
 
 // Custom dedicated proprietor image assets
@@ -28,13 +28,13 @@ const portraits = [
   fallback_logo.url,    // 4. Mrs. I. O. Agboola (Fallback)
   pst_mrs_orioke.url,   // 5. Pastor (Mrs.) Dunni Orioke
   mrs_afolabi.url,       // 6. Prof. (Mrs.) M. O. Afolabi
-  mr_agboola.url,
-  mrs_agboola.url
+  mr_agboola.url,       // 7. Mr. Agboola
+  mrs_agboola.url       // 8. Mrs. Agboola
 ];
 
 const proprietors = [
   "Pastor (Prof.) Akin Agboola",
-  "Mrs. I. O. Agboola"
+  "Mrs. I. O. Agboola",
   "Pastor (Prof.) Akin Agboola",
   "Pastor (Dr.) Odun Orioke",
   "Rev. (Prof.) E.R.I. Afolabi",
@@ -138,12 +138,12 @@ export default function About() {
         <div className="container mx-auto px-6 grid md:grid-cols-3 gap-12">
           <Reveal>
             <h2 className="font-display text-3xl md:text-4xl">Our proprietors</h2>
-            <p className="mt-4 opacity-80">The six founding educationists who established the school in 1993.</p>
+            <p className="mt-4 opacity-80">The founding educationists who established the school in 1993.</p>
           </Reveal>
           <Reveal delay={120} className="md:col-span-2">
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {proprietors.map((p, i) => (
-                <div key={p} className="group lift-on-hover">
+                <div key={`${p}-${i}`} className="group lift-on-hover">
                   <div className="img-zoom relative aspect-[4/5] rounded-2xl overflow-hidden bg-primary-foreground/10 border border-primary-foreground/15">
                     <img
                       src={portraits[i]}
@@ -209,7 +209,7 @@ export default function About() {
                   As a Christian, co-educational school, we operate on the principles of love, faith,
                   fairness, honesty and holiness. Christian virtues and disciplines are woven through
                   every part of school life, while we respect that faith outside school is freely
-                  practiced.
+                  practed.
                 </p>
               </div>
             </div>
