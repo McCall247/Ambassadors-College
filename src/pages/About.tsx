@@ -27,8 +27,8 @@ const portraits = [
   prof_afolabi.url,     // 3. Rev. (Prof.) E.R.I. Afolabi
   fallback_logo.url,    // 4. Mrs. I. O. Agboola (Fallback)
   pst_mrs_orioke.url,   // 5. Pastor (Mrs.) Dunni Orioke
-  mrs_afolabi.url       // 6. Prof. (Mrs.) M. O. Afolabi
-  mr_agboola.url
+  mrs_afolabi.url,       // 6. Prof. (Mrs.) M. O. Afolabi
+  mr_agboola.url,
   mrs_agboola.url
 ];
 
