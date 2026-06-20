@@ -12,6 +12,8 @@ const dr_orioke = { url: "/pst.dr.orioke.jpg" };
 const prof_afolabi = { url: "/professorafolabi.jpeg" };
 const mrs_afolabi = { url: "/mrs.Afolabi.jpeg" };
 const pst_mrs_orioke = { url: "/pst. mrs.orioke.png" };
+const mr_agboola = { url: "/mragboola.jpeg" };
+const mrs_agboola = { url: "/missagboola.jpeg" };
 const fallback_logo = { url: "/logo.png" };            // Fallback for unnamed founders
 
 // Custom dedicated leadership image assets
@@ -26,9 +28,13 @@ const portraits = [
   fallback_logo.url,    // 4. Mrs. I. O. Agboola (Fallback)
   pst_mrs_orioke.url,   // 5. Pastor (Mrs.) Dunni Orioke
   mrs_afolabi.url       // 6. Prof. (Mrs.) M. O. Afolabi
+  mr_agboola.url
+  mrs_agboola.url
 ];
 
 const proprietors = [
+  "Pastor (Prof.) Akin Agboola",
+  "Mrs. I. O. Agboola"
   "Pastor (Prof.) Akin Agboola",
   "Pastor (Dr.) Odun Orioke",
   "Rev. (Prof.) E.R.I. Afolabi",
