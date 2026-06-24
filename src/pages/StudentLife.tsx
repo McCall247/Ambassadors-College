@@ -4,7 +4,7 @@ import { Reveal } from "@/components/Reveal";
 
 import { CTABanner } from "@/components/CTABanner";
 
-const life1 = "/student-life-1.jpg";
+const life1 = "/characterschool.jpeg";
 const life2 = "/lifeon campus2.jpeg";
 const life3 = "/lifeon campus4.jpeg";
 const banner = "/lifeon campus6.jpeg";
