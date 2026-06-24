@@ -5,7 +5,7 @@ import { Quote } from "lucide-react";
 
 // Section level image path updates
 const campus = { url: "/acibuilding.png" };           // Changed for 'About the college'
-const heritage = { url: "/characterschool.png" };     // Changed for 'Character of the school'
+const heritage = { url: "/characterschool.jpeg" };     // Changed for 'Character of the school'
 
 // Custom dedicated proprietor image assets
 const dr_orioke = { url: "/pst.dr.orioke.jpg" };
