@@ -6,7 +6,7 @@ import { ArrowRight, ArrowUpRight, BookOpen, Award, Users, Sparkles, Plane, Scis
 const campus = { url: "/campus.jpg" };
 
 // Updated asset paths
-const heroImage = { url: "/characterschool.jpeg" }; // Changed Hero section image path
+const heroImage = { url: "/building.png" }; // Changed Hero section image path
 const building = { url: "/lifeon campus4.jpeg" };      // Kept ourheritage.jpeg
 const portrait1 = { url: "/omoyeni.jpeg" };         // Kept omoyeni.jpeg
 
