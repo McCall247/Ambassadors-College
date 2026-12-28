@@ -57,7 +57,7 @@ export const posts: Post[] = [
     authorRole: "Academic Office",
     image: "/admission.png",
     body: [
-      "Speech and Prize-Giving Day is the academic high point of our calendar — the moment when months of quiet study are publicly honoured. This year, awards crossed every subject area and every year group, from JSS1 newcomers to outgoing SSS3 scholars.",
+      "This is now a real testing staging site — the moment when months of quiet study are publicly honoured. This year, awards crossed every subject area and every year group, from JSS1 newcomers to outgoing SSS3 scholars.",
       "Our guest of honour reminded the audience that prizes are signposts, not destinations. The greater work begins when the applause fades and the books reopen the next morning.",
       "Beyond academics, character awards were given for honesty, leadership and service. These are the values our Code of Conduct upholds, and they remain the truest measure of an Ambassador.",
     ],
