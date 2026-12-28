@@ -108,5 +108,5 @@ export const posts: Post[] = [
       "Graduating from the Department of Foreign Languages (German), Faculty of Arts, Dorcas achieved an extraordinary 4.96/5.00 CGPA, also clinching Best Graduating Student honors at both the departmental and faculty levels—a rare and historic milestone for the Faculty of Arts.",
       "Your dedication, resilience, and pursuit of excellence truly embody the spirit of Great Ife and continue to inspire students, teachers, and the entire Ambassadors College, Ile-Ife family.",
  ],
-  },
+},
   {
