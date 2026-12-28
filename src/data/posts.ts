@@ -45,24 +45,6 @@ export const posts: Post[] = [
       "Beyond academics, character awards were given for honesty, leadership and service. These are the values our Code of Conduct upholds, and they remain the truest measure of an Ambassador.",
     ],
   },
-
-{
-    slug: "This-is-a-test",
-    title: "The whole test",
-    excerpt: "A celebration of academic distinction and character, with awards across all subject areas and year groups.",
-    date: "February 02, 2026",
-    readTime: "4 min read",
-    tag: "Academics",
-    author: "Vice Principal (Academics)",
-    authorRole: "Academic Office",
-    image: "/newyear.png",
-    body: [
-      "This is now a real testing staging site — the moment when months of quiet study are publicly honoured. This year, awards crossed every subject area and every year group, from JSS1 newcomers to outgoing SSS3 scholars.",
-      "Our guest of honour reminded the audience that prizes are signposts, not destinations. The greater work begins when the applause fades and the books reopen the next morning.",
-      "Beyond academics, character awards were given for honesty, leadership and service. These are the values our Code of Conduct upholds, and they remain the truest measure of an Ambassador.",
-    ],
-  },
-
   
   {
     slug: "assessment-day-guide",
