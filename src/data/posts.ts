@@ -93,4 +93,20 @@ export const posts: Post[] = [
       "The PTA, recognized nationwide by the Federal Ministry of Education, continues to be a serious partner in the life of the school. Every parent is encouraged to attend.",
     ],
   },
+  {
+    slug: "OAU 50th convocation best graduating student",
+    title: "aci alumna",
+    excerpt: "Ezekiel Dorcas Oluwayanmi graduated from Ambassadors College, Ile-Ife in year 2021. She graduated as the overall best graduating OAU student with highest CGPA of 4.96/5.0",
+    date: "December 10, 2026",
+    readTime: "4 min read",
+    tag: "Community",
+    author: "OAU website",
+    authorRole: "ACI School management",
+    image: "/beststudent.jpg",
+    body: [
+      "We celebrate Ezekiel Dorcas Oluwayanmi, a proud alumna of Ambassadors College, Ile-Ife, who has emerged as the Overall Best Graduating Student at Obafemi Awolowo University’s (OAU) 50th Convocation Ceremony.",
+      "Graduating from the Department of Foreign Languages (German), Faculty of Arts, Dorcas achieved an extraordinary 4.96/5.00 CGPA, also clinching Best Graduating Student honors at both the departmental and faculty levels—a rare and historic milestone for the Faculty of Arts.",
+      "Your dedication, resilience, and pursuit of excellence truly embody the spirit of Great Ife and continue to inspire students, teachers, and the entire Ambassadors College, Ile-Ife family.",
+  
 ];
+
