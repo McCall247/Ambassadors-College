@@ -95,7 +95,7 @@ export const posts: Post[] = [
   },
   {
     slug: "OAU-50th-convocation-best-graduating-student",
-    title: "aci alumna",
+    title: "ACI Alumna",
     excerpt: "Ezekiel Dorcas Oluwayanmi graduated from Ambassadors College, Ile-Ife in year 2021. She graduated as the overall best graduating OAU student with highest CGPA of 4.96/5.0",
     date: "December 10, 2026",
     readTime: "4 min read",
